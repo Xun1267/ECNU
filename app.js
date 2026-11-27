@@ -292,6 +292,7 @@ function school() {
 
 let currentRoute;
 let activationAnimation;
+let navigationVersion = 0;
 let quoteIndex = 0;
 const routeScroll = new Map();
 const openChapters = new Map();
@@ -349,9 +350,21 @@ function updateQuote() {
   text.lang = lang;
   text.nextElementSibling.textContent = citation;
 }
-function renderRoute() {
+async function renderRoute() {
   const next = route();
-  if (next.key === currentRoute?.key) return;
+  const version = ++navigationVersion;
+  const opacity = getComputedStyle(main).opacity;
+  activationAnimation?.cancel();
+
+  if (next.key === currentRoute?.key) {
+    if (!reduceMotion.matches && Number(opacity) < 1) {
+      activationAnimation = main.animate([{ opacity }, { opacity: 1 }], {
+        duration: 240,
+        easing: "ease-out",
+      });
+    }
+    return;
+  }
 
   if (currentRoute) {
     routeScroll.set(currentRoute.key, window.scrollY);
@@ -360,8 +373,16 @@ function renderRoute() {
     else openChapters.delete(currentRoute.key);
   }
 
-  const returning = routeScroll.has(next.key);
   const navigated = Boolean(currentRoute);
+  if (navigated && !reduceMotion.matches) {
+    activationAnimation = main.animate([{ opacity }, { opacity: 0 }], {
+      duration: 220,
+      easing: "ease-in-out",
+      fill: "forwards",
+    });
+    await activationAnimation.finished.catch(() => {});
+    if (version !== navigationVersion) return;
+  }
   currentRoute = next;
   document.title = next.title
     ? `${next.title} · 会意 · leornian`
@@ -385,13 +406,13 @@ function renderRoute() {
       behavior: "instant",
     });
     main.focus({ preventScroll: true });
-    if (!reduceMotion.matches && !returning) {
+    if (!reduceMotion.matches) {
       activationAnimation = main.animate(
         [
-          { opacity: 0.78, transform: "translateY(4px)" },
+          { opacity: 0, transform: "translateY(5px)" },
           { opacity: 1, transform: "translateY(0)" },
         ],
-        { duration: 185, easing: "cubic-bezier(.22,1,.36,1)" },
+        { duration: 360, easing: "cubic-bezier(.22,1,.36,1)" },
       );
     }
   }
