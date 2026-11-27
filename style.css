@@ -459,19 +459,33 @@ figcaption {
 }
 .volume a {
   display: grid;
-  grid-template-columns: 34px minmax(0, 1fr) 18px;
-  align-items: baseline;
-  gap: 10px;
+  grid-template-columns: clamp(62px, 7vw, 88px) minmax(0, 1fr) 18px;
+  align-items: center;
+  gap: clamp(12px, 2vw, 23px);
   height: 100%;
-  padding: 12px 2px 13px;
+  padding: 14px 3px;
   border-bottom: 1px solid var(--rule);
 }
 .volume a:hover {
   background: var(--wash);
 }
-.volume-no {
-  color: var(--accent);
-  font: 600 18px/1 var(--latin);
+.volume-preview {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  aspect-ratio: 3 / 4;
+  background: var(--wash);
+}
+.textbook-cover {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+.volume-preview img {
+  max-height: calc(clamp(62px, 7vw, 88px) * 1.22);
+  max-width: 90%;
 }
 .volume-note h3 {
   font-size: 20px;
@@ -660,9 +674,52 @@ figcaption {
 .mobile-courses {
   display: none;
 }
+.reading-layout .artwork img {
+  aspect-ratio: auto;
+  max-height: clamp(205px, 36vw, 345px);
+  object-fit: contain;
+  object-position: center;
+  background: var(--wash);
+}
 .book-entry {
-  padding: 2px 0 2px 15px;
-  border-left: 3px solid var(--accent);
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 17px clamp(17px, 3vw, 30px);
+}
+.book-entry:has(.book-covers li:nth-child(2)) {
+  grid-template-columns: minmax(0, 1fr);
+}
+.book-covers {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 0;
+}
+.book-covers li {
+  width: clamp(65px, 13vw, 114px);
+}
+.book-covers a {
+  display: grid;
+  text-align: center;
+  font: 13px/1.5 var(--sans);
+  gap: 4px;
+}
+.book-image {
+  display: block;
+  position: relative;
+  aspect-ratio: 3 / 4;
+  background: var(--wash);
+}
+.book-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.book-covers a:hover .book-image {
+  outline: 1px solid var(--strong-rule);
 }
 .book-entry h3 {
   margin-top: 0;
@@ -1083,9 +1140,6 @@ tbody tr:last-child td {
   }
   .mobile-courses nav {
     padding: 6px 0 0 12px;
-  }
-  .reading-layout .artwork img {
-    aspect-ratio: 1.9;
   }
   .chapter-body {
     padding-left: 12px;

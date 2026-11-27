@@ -37,17 +37,43 @@ const art = {
     640,
     628,
   ],
+  ancient: [
+    "佚名《后赤壁赋图》团扇，14 世纪末至 15 世纪初",
+    "https://www.metmuseum.org/art/collection/search/44451",
+    1119,
+    1050,
+  ],
+  contemporary: [
+    "让·E. 诺伍德摄影，1979 年上海街头，美国国会图书馆",
+    "https://www.loc.gov/item/2012650119/",
+    1024,
+    683,
+  ],
+  theory: [
+    "惠特曼《哥伦布之思》手稿，美国国会图书馆",
+    "https://www.loc.gov/exhibits/whitman/sage.html#0059",
+    321,
+    640,
+  ],
+  "classical-criticism": [
+    "沈周《行书赠汉文诗》扇页，1493，大都会艺术博物馆",
+    "https://www.metmuseum.org/art/collection/search/45684",
+    1150,
+    598,
+  ],
+  "western-criticism": [
+    "亚里士多德《诗学》1780 年版扉页，悉尼大学馆藏影像",
+    "https://commons.wikimedia.org/wiki/File:Aristotle_poetics.jpg",
+    609,
+    1050,
+  ],
+  "modern-criticism": [
+    "康定斯基《构成第八号》，1923",
+    "https://commons.wikimedia.org/wiki/File:Kandinsky_-_Composition_8,_1923.jpg",
+    980,
+    682,
+  ],
 };
-const courseArt = [
-  "landscape",
-  "modern",
-  "modern",
-  "world",
-  "",
-  "landscape",
-  "",
-  "",
-];
 
 function artwork(key, eager = false) {
   const [credit, url, width, height] = art[key];
@@ -65,12 +91,15 @@ function subjectIndex() {
       `<li><a href="#subjects/${code}"><span class="code">${code}</span><span class="subject-text"><strong>${title}</strong><small>${description}</small></span><span class="marks">${points} 分</span><span class="row-arrow">${arrow}</span></a></li>`,
   ).join("")}</ol>`;
 }
+function coverImage([file, width, height], alt = "") {
+  return `<img class="textbook-cover" src="assets/book-${file}.webp" width="${width}" height="${height}" alt="${alt}" loading="lazy" decoding="async">`;
+}
 function courseCollection() {
   return `<ol class="course-collection">${LITERATURE.map(
     (course, i) => `
     <li class="volume">
       <a href="${courseHref(course)}">
-        <span class="volume-no">${number(i)}</span>
+        <span class="volume-preview">${coverImage(BOOK_COVERS[course.id][0])}</span>
         <div class="volume-note"><h3>${course.title}</h3><p>${COURSE_SCOPE[i]}</p><small>${course.book}</small></div>
         <span class="volume-arrow">${arrow}</span>
       </a>
@@ -202,7 +231,18 @@ function eraMap(i) {
 }
 function bookEntry(course, index) {
   const [publisher, edition, url, intro] = BOOKS[index];
-  return `<div class="book-entry"><div><h3>${course.book}</h3><p class="edition">${course.author} · ${publisher} · ${edition}</p><p>${intro}</p>
+  const covers = BOOK_COVERS[course.id]
+    .map((cover) => {
+      const [, , , volume, volumeUrl = url] = cover;
+      return `<li><a href="${volumeUrl}" target="_blank" rel="noopener" aria-label="${course.book}${volume ? " · " + volume : ""}出版信息">
+      <span class="book-image">${coverImage(cover, course.book + (volume ? " · " + volume : "") + "封面")}</span>
+      ${volume ? `<span>${volume}</span>` : ""}
+    </a></li>`;
+    })
+    .join("");
+  return `<div class="book-entry">
+    <ul class="book-covers">${covers}</ul>
+    <div class="book-description"><h3>${course.book}</h3><p class="edition">${course.author} · ${publisher} · ${edition}</p><p>${intro}</p>
     <p>${sourceLink(url, "查看版本与出版信息")}</p></div></div>`;
 }
 function literatureCourse(course) {
@@ -214,7 +254,7 @@ function literatureCourse(course) {
     <div class="breadcrumbs"><a href="#subjects">考试科目</a><span> / </span><a href="#subjects/847">847 文学基础</a></div>
     ${heading(course.title, `文学课程 ${number(i)} / ${LITERATURE.length}`, COURSE_SCOPE[i])}
     <div class="reading-layout"><article class="prose">
-      ${courseArt[i] ? artwork(courseArt[i]) : ""}
+      ${artwork(course.id)}
       ${standaloneSection("intro", "学科介绍", `<p>${course.intro}</p><h3>学习重点</h3><p>${course.focus}</p>`)}
       ${standaloneSection("book", "参考教材", bookEntry(course, i))}
       ${standaloneSection("map", mapTitle, eraMap(i))}

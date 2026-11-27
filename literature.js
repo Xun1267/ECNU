@@ -198,7 +198,7 @@ const LITERATURE = [
   {
     id: "world",
     title: "外国文学史",
-    author: "郑克鲁 主编",
+    author: "郑克鲁、蒋承勇 主编",
     book: "《外国文学史》上下册",
     intro:
       "按时期与地区建立阅读坐标，观察史诗、戏剧、诗歌与小说如何回应不同社会的宗教、哲学和日常经验。两册教材的概述用于定位思潮，作家专章用于建立作品证据。",
@@ -531,6 +531,50 @@ const BOOKS = [
     "以流派和理论家展开，适合建立概念谱系，并组织同一作品的多种批评实践。",
   ],
 ];
+// 第一张用于课程目录。多卷教材在详情页逐册列出。
+const BOOK_COVERS = {
+  ancient: [
+    ["ancient", 217, 300, "第一卷"],
+    [
+      "ancient-2",
+      208,
+      300,
+      "第二卷",
+      "https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=59cf65cfba9eb884cf822ab2",
+    ],
+    [
+      "ancient-3",
+      208,
+      300,
+      "第三卷",
+      "https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=59cf7107ba9eb884cf822eac",
+    ],
+    [
+      "ancient-4",
+      218,
+      300,
+      "第四卷",
+      "https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=59cf710fba9eb884cf822eae",
+    ],
+  ],
+  modern: [["modern", 224, 224]],
+  contemporary: [["contemporary", 224, 224]],
+  world: [
+    ["world", 224, 298, "上册"],
+    [
+      "world-2",
+      224,
+      298,
+      "下册",
+      "https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=59cf5a63ba9eb884cf82264c",
+    ],
+  ],
+  theory: [["theory", 224, 294]],
+  "classical-criticism": [["classical-criticism", 214, 300]],
+  "western-criticism": [["western-criticism", 223, 300]],
+  "modern-criticism": [["modern-criticism", 214, 300]],
+};
+
 const COURSE_SCOPE = [
   "从先秦到近代，梳理诗文、小说与戏曲的流变",
   "文学革命、社团与现代文体的建立",
