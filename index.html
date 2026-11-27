@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="会意 · leornian，文学学习与考研备考平台。查阅华东师范大学学科教学（语文）考试科目、847 文学课程、参考教材与院校考情。"
+    />
+    <meta name="theme-color" content="#f8f7f3" />
+    <meta property="og:site_name" content="会意 · leornian" />
+    <title>会意 · leornian</title>
+    <script>
+      try {
+        const theme = localStorage.getItem("leornian-theme");
+        if (theme === "light" || theme === "dark")
+          document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+    <link rel="icon" href="assets/leornian.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="data.js"></script>
+    <script defer src="literature.js"></script>
+    <script defer src="reference.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">跳至正文</a>
+    <header class="masthead">
+      <div class="shell header-grid">
+        <a class="brand" href="#home"
+          ><span>会意</span><span lang="en">leornian</span></a
+        >
+        <nav class="primary-nav" aria-label="主导航">
+          <a href="#home" data-page="home">首页</a>
+          <a href="#subjects" data-page="subjects">考试科目</a>
+          <a href="#plan" data-page="plan">备考指南</a>
+          <a href="#school" data-page="school">院校考情</a>
+          <span class="nav-indicator" aria-hidden="true"></span>
+        </nav>
+        <button
+          type="button"
+          class="theme-switch"
+          aria-label="夜读模式"
+          aria-pressed="false"
+        ></button>
+      </div>
+    </header>
+    <main class="shell" id="main" tabindex="-1"></main>
+    <footer class="shell footer">
+      <a class="brand" href="#home"
+        ><span>会意</span><span lang="en">leornian</span></a
+      >
+      <p>文学学习与考研备考</p>
+      <a href="https://github.com/Xun1267/ECNU">GitHub ↗</a>
+    </footer>
+    <noscript>请启用 JavaScript 以打开会意的课程目录。</noscript>
+  </body>
+</html>
