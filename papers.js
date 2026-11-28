@@ -997,8 +997,8 @@
     );
     if (!matched.length) {
       container.innerHTML = `
-        <p class="course-papers-empty">本课程真题与知识点分类数据待补充，可在历年真题栏目按年份、题型与关键词查阅。</p>
-        <p><a class="text-link" href="#subjects/847/papers">前往 847 历年真题 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></a></p>`;
+        <p class="course-papers-empty">本课程真题与知识点分类数据待补充，可在 847 真题栏目按年份、题型与关键词查阅。</p>
+        <p><a class="text-link" href="#papers">前往 847 真题 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></a></p>`;
       return;
     }
 

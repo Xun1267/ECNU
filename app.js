@@ -169,25 +169,24 @@ function subjectTabs(active) {
   ).join("")}</nav>`;
 }
 function literatureOverview() {
-  return `${heading("847 文学基础", "专业课 · 150 分", "四个知识板块，八门文学课程，2003—2026 年历年真题。")}${subjectTabs("847")}
-    <nav class="overview-jump" aria-label="本页栏目">
-      <a href="#scope" data-anchor="scope">考试范围</a>
-      <a href="#courses" data-anchor="courses">课程目录</a>
-      <a href="#papers" data-anchor="papers">历年真题</a>
-      <a href="#paper-stats" data-anchor="paper-stats">真题统计</a>
-      <a href="#study-plan" data-anchor="study-plan">三轮研读</a>
-    </nav>
-    <section id="scope" class="overview-intro prose"><h2>考试范围</h2>${LIT_EXAM_HTML}</section>
-    <section id="courses" class="collection-section">${sectionHeading("课程目录")}${courseCollection()}</section>
-    <section id="papers" class="essay-section papers-section">
-      ${sectionHeading("历年真题", `<a class="text-link" href="#paper-stats" data-anchor="paper-stats">真题统计 ${arrow}</a>`)}
+  return `${heading("847 文学基础", "专业课 · 150 分", "四个知识板块，八门文学课程。")}${subjectTabs("847")}
+    <section class="overview-intro prose"><h2>考试范围</h2>${LIT_EXAM_HTML}</section>
+    <section class="collection-section">${sectionHeading("课程目录")}${courseCollection()}</section>
+    <section class="prose essay-section"><h2>三轮研读</h2><p>第一轮按课程目录通读教材、观看课程。文学理论基础可以与现当代文学并行。第二轮以体裁与思潮串联作家作品，整理比较题。第三轮限时完成论述，用文本细节检验观点。</p>${linked("#plan", "查看备考指南")}</section>`;
+}
+function papersPage() {
+  return `${heading("847 真题", "2003—2026 年 · 24 套试卷", "337 道历年真题与参考答案，按原卷题型、顺序与分值编排。")}
+    <section id="papers" class="papers-section papers-standalone">
+      <div class="papers-top-bar">
+        <span class="section-note">默认收起答案，点击每题下方按钮原地展开</span>
+        <a class="text-link" href="#paper-stats" data-anchor="paper-stats">真题统计 ${arrow}</a>
+      </div>
       <div class="papers-mount" data-papers-mount><p class="papers-loading">正在载入历年真题…</p></div>
     </section>
     <section id="paper-stats" class="essay-section stats-section">
-      ${sectionHeading("真题统计", `<a class="text-link" href="#papers" data-anchor="papers">返回试卷 ${arrow}</a>`)}
+      ${sectionHeading("真题统计", `<a class="text-link" href="#papers" data-anchor="papers">返回真题 ${arrow}</a>`)}
       <div class="stats-mount" data-stats-mount></div>
-    </section>
-    <section id="study-plan" class="prose essay-section"><h2>三轮研读</h2><p>第一轮按课程目录通读教材、观看课程。文学理论基础可以与现当代文学并行。第二轮以体裁与思潮串联作家作品，整理比较题。第三轮限时完成论述，用文本细节检验观点。</p>${linked("#plan", "查看备考指南")}</section>`;
+    </section>`;
 }
 function resourceItem({ title, url, why }) {
   return `<div class="resource-item"><h3>${sourceLink(url, title)}</h3><p>${why}</p></div>`;
@@ -361,6 +360,14 @@ function route() {
     return { key: "home", page: "home", title: "", view: home };
   if (page === "plan")
     return { key: "plan", page, title: "备考指南", view: plan };
+  if (page === "papers")
+    return {
+      key: "papers",
+      page: "papers",
+      title: "847真题",
+      anchor: code === "stats" ? "paper-stats" : "",
+      view: papersPage,
+    };
   if (page === "school")
     return { key: "school", page, title: "院校考情", view: school };
   if (page === "subjects") {
@@ -375,6 +382,14 @@ function route() {
         title,
         view: () => subjectDetail(item),
       };
+    if (courseId === "papers" || courseId === "stats")
+      return {
+        key: "papers",
+        page: "papers",
+        title: "847真题",
+        anchor: courseId === "stats" ? "paper-stats" : "",
+        view: papersPage,
+      };
     const course = LITERATURE.find((item) => item.id === courseId);
     if (course)
       return {
@@ -383,17 +398,10 @@ function route() {
         title: course.title,
         view: () => literatureCourse(course),
       };
-    const anchor =
-      courseId === "papers"
-        ? "papers"
-        : courseId === "stats"
-          ? "paper-stats"
-          : "";
     return {
       key: "subjects/847",
       page,
       title,
-      anchor,
       view: literatureOverview,
     };
   }
