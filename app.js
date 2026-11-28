@@ -169,10 +169,25 @@ function subjectTabs(active) {
   ).join("")}</nav>`;
 }
 function literatureOverview() {
-  return `${heading("847 文学基础", "专业课 · 150 分", "四个知识板块，八门文学课程。")}${subjectTabs("847")}
-    <section class="overview-intro prose"><h2>考试范围</h2>${LIT_EXAM_HTML}</section>
-    <section class="collection-section">${sectionHeading("课程目录")}${courseCollection()}</section>
-    <section class="prose essay-section"><h2>三轮研读</h2><p>第一轮按课程目录通读教材、观看课程。文学理论基础可以与现当代文学并行。第二轮以体裁与思潮串联作家作品，整理比较题。第三轮限时完成论述，用文本细节检验观点。</p>${linked("#plan", "查看备考指南")}</section>`;
+  return `${heading("847 文学基础", "专业课 · 150 分", "四个知识板块，八门文学课程，2003—2026 年历年真题。")}${subjectTabs("847")}
+    <nav class="overview-jump" aria-label="本页栏目">
+      <a href="#scope" data-anchor="scope">考试范围</a>
+      <a href="#courses" data-anchor="courses">课程目录</a>
+      <a href="#papers" data-anchor="papers">历年真题</a>
+      <a href="#paper-stats" data-anchor="paper-stats">真题统计</a>
+      <a href="#study-plan" data-anchor="study-plan">三轮研读</a>
+    </nav>
+    <section id="scope" class="overview-intro prose"><h2>考试范围</h2>${LIT_EXAM_HTML}</section>
+    <section id="courses" class="collection-section">${sectionHeading("课程目录")}${courseCollection()}</section>
+    <section id="papers" class="essay-section papers-section">
+      ${sectionHeading("历年真题", `<a class="text-link" href="#paper-stats" data-anchor="paper-stats">真题统计 ${arrow}</a>`)}
+      <div class="papers-mount" data-papers-mount><p class="papers-loading">正在载入历年真题…</p></div>
+    </section>
+    <section id="paper-stats" class="essay-section stats-section">
+      ${sectionHeading("真题统计", `<a class="text-link" href="#papers" data-anchor="papers">返回试卷 ${arrow}</a>`)}
+      <div class="stats-mount" data-stats-mount></div>
+    </section>
+    <section id="study-plan" class="prose essay-section"><h2>三轮研读</h2><p>第一轮按课程目录通读教材、观看课程。文学理论基础可以与现当代文学并行。第二轮以体裁与思潮串联作家作品，整理比较题。第三轮限时完成论述，用文本细节检验观点。</p>${linked("#plan", "查看备考指南")}</section>`;
 }
 function resourceItem({ title, url, why }) {
   return `<div class="resource-item"><h3>${sourceLink(url, title)}</h3><p>${why}</p></div>`;
@@ -259,6 +274,7 @@ function literatureCourse(course) {
       ${standaloneSection("book", "参考教材", bookEntry(course, i))}
       ${standaloneSection("map", mapTitle, eraMap(i))}
       ${standaloneSection("chapters", "章节目录与作品", chapterLibrary(course.chapters))}
+      ${standaloneSection("past-questions", "相关真题", `<div class="course-papers" data-course-papers="${course.id}"></div>`)}
       ${standaloneSection("method", "学习方法", `<p>${course.method}</p><h3>阶段安排</h3><p>${course.schedule}</p>`)}
       ${standaloneSection("resources", "网络课程", resourceItem(course.resource))}
       <div class="pagination">${previous ? linked(courseHref(previous), `上一门 · ${previous.title}`) : linked("#subjects/847", "返回课程目录")}${next ? linked(courseHref(next), `下一门 · ${next.title}`) : linked("#plan", "备考指南")}</div>
@@ -268,6 +284,7 @@ function literatureCourse(course) {
         ["book", "参考教材"],
         ["map", mapTitle],
         ["chapters", "章节目录与作品"],
+        ["past-questions", "相关真题"],
         ["method", "学习方法"],
         ["resources", "网络课程"],
       ],
@@ -366,7 +383,19 @@ function route() {
         title: course.title,
         view: () => literatureCourse(course),
       };
-    return { key: "subjects/847", page, title, view: literatureOverview };
+    const anchor =
+      courseId === "papers"
+        ? "papers"
+        : courseId === "stats"
+          ? "paper-stats"
+          : "";
+    return {
+      key: "subjects/847",
+      page,
+      title,
+      anchor,
+      view: literatureOverview,
+    };
   }
   return {
     key: "missing",
@@ -403,6 +432,11 @@ async function renderRoute() {
         easing: "ease-out",
       });
     }
+    if (next.anchor) {
+      document.getElementById(next.anchor)?.scrollIntoView({
+        behavior: reduceMotion.matches ? "instant" : "smooth",
+      });
+    }
     return;
   }
 
@@ -437,14 +471,19 @@ async function renderRoute() {
   main.innerHTML = next.view();
   updateQuote();
   if (openChapters.has(next.key)) {
-    main.querySelector(`[data-chapter="${openChapters.get(next.key)}"]`).open =
-      true;
+    const el = main.querySelector(
+      `[data-chapter="${openChapters.get(next.key)}"]`,
+    );
+    if (el) el.open = true;
   }
+  window.initLeornianPapers?.(next);
   if (navigated) {
-    window.scrollTo({
-      top: routeScroll.get(next.key) || 0,
-      behavior: "instant",
-    });
+    if (!next.anchor) {
+      window.scrollTo({
+        top: routeScroll.get(next.key) || 0,
+        behavior: "instant",
+      });
+    }
     main.focus({ preventScroll: true });
     if (!reduceMotion.matches) {
       activationAnimation = main.animate(

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "courses": [
+    { "id": "ancient", "title": "中国古代文学史" },
+    { "id": "modern", "title": "中国现代文学史" },
+    { "id": "contemporary", "title": "中国当代文学史" },
+    { "id": "world", "title": "外国文学史" },
+    { "id": "theory", "title": "文学理论基础" },
+    { "id": "classical-criticism", "title": "中国古代文论" },
+    { "id": "western-criticism", "title": "西方文论史" },
+    { "id": "modern-criticism", "title": "当代西方文艺理论" }
+  ],
+  "mappings": {}
+}

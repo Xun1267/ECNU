@@ -1,0 +1,3297 @@
+{
+  "schema_version": 1,
+  "subject_code": "847",
+  "subject_name": "文学基础",
+  "year_range": [
+    2003,
+    2026
+  ],
+  "paper_count": 24,
+  "question_count": 337,
+  "answer_count": 320,
+  "papers": [
+    {
+      "year": 2026,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "名词解释（共40分，每题10分）",
+          "questions": [
+            {
+              "id": "847-2026-definition-01",
+              "number": 1,
+              "question": "《女神》",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2026-definition-02",
+              "number": 2,
+              "question": "拜伦式英雄",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2026-definition-03",
+              "number": 3,
+              "question": "邺下文人集团",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2026-definition-04",
+              "number": 4,
+              "question": "叙事视角",
+              "points": 10,
+              "has_answer": true
+            }
+          ],
+          "section_score": 40
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "简答题（共60分，每题15分）",
+          "questions": [
+            {
+              "id": "847-2026-short_answer-01",
+              "number": 1,
+              "question": "简述王维晚年诗歌艺术特征及成因",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2026-short_answer-02",
+              "number": 2,
+              "question": "简述现代性的主要特征",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2026-short_answer-03",
+              "number": 3,
+              "question": "简述1980年代“重写文学史”讨论的价值和意义",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2026-short_answer-04",
+              "number": 4,
+              "question": "简述《神曲》主人公的旅行路线和各个阶段的向导、见闻",
+              "points": 15,
+              "has_answer": true
+            }
+          ],
+          "section_score": 60
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "论述题（共50分，每题25分）",
+          "questions": [
+            {
+              "id": "847-2026-essay-01",
+              "number": 1,
+              "question": "苏轼在《与鲜于子骏书》：“近却颇作小词，虽无柳七郎风味，亦别是一家”请谈谈你的理解。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2026-essay-02",
+              "number": 2,
+              "question": "1934年鲁迅的《门外文谈》中写道：旧文学衰颓时，因为摄取民间文学或外国文学而起一个新的转变，这例子是常见于文学史上的。这句话同样可以用来评价鲁迅自身的文学贡献。结合具体作品分析“民间文学”或“外国文学”如何影响鲁迅的文学创作。",
+              "points": 25,
+              "has_answer": true
+            }
+          ],
+          "section_score": 50
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "名词解释（共40分，每题10分）",
+          "questions": [
+            {
+              "id": "847-2025-definition-01",
+              "number": 1,
+              "question": "意境",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2025-definition-02",
+              "number": 2,
+              "question": "《讲话》",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2025-definition-03",
+              "number": 3,
+              "question": "魔幻现实主义",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2025-definition-04",
+              "number": 4,
+              "question": "以意逆志",
+              "points": 10,
+              "has_answer": true
+            }
+          ],
+          "section_score": 40
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "简答题（共60分，每题15分）",
+          "questions": [
+            {
+              "id": "847-2025-short_answer-01",
+              "number": 1,
+              "question": "简述伊瑟尔“文本召唤结构”的理论要点。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2025-short_answer-02",
+              "number": 2,
+              "question": "简述“中国新诗派”的诗歌理论主张。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2025-short_answer-03",
+              "number": 3,
+              "question": "简述《唐·吉诃德》与中世纪骑士小说的关系。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2025-short_answer-04",
+              "number": 4,
+              "question": "简要分析“兴、观、群、怨”的内涵。",
+              "points": 15,
+              "has_answer": true
+            }
+          ],
+          "section_score": 60
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "论述题（共50分，每题25分）",
+          "questions": [
+            {
+              "id": "847-2025-essay-01",
+              "number": 1,
+              "question": "赵树理曾说：“我的作品，我自己常常叫它是‘问题小说’。…因为我写的小说，都是在我下乡工作时工作中所碰到的问题，感到那个问题会妨碍我们的工作进程，应该把它提出来。”请你结合具体材料，谈谈你对赵树理“问题小说”的理解。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2025-essay-02",
+              "number": 2,
+              "question": "论述《史记》对中国文学的影响。",
+              "points": 25,
+              "has_answer": true
+            }
+          ],
+          "section_score": 50
+        }
+      ],
+      "notes": [
+        "简答题、论述题分值按相邻年份常见结构推定，题图未标明。"
+      ]
+    },
+    {
+      "year": 2024,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "名词解释（共40分，每题10分）",
+          "questions": [
+            {
+              "id": "847-2024-definition-01",
+              "number": 1,
+              "question": "《女神》",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2024-definition-02",
+              "number": 2,
+              "question": "维吉尔",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2024-definition-03",
+              "number": 3,
+              "question": "优美与崇高",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2024-definition-04",
+              "number": 4,
+              "question": "荆公体",
+              "points": 10,
+              "has_answer": true
+            }
+          ],
+          "section_score": 40
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "简答题（共60分，每题15分）",
+          "questions": [
+            {
+              "id": "847-2024-short_answer-01",
+              "number": 1,
+              "question": "《三国演义》的成书过程。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2024-short_answer-02",
+              "number": 2,
+              "question": "古希腊三大悲剧家的戏剧特点。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2024-short_answer-03",
+              "number": 3,
+              "question": "尼采的“日神精神”和“酒神精神”。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2024-short_answer-04",
+              "number": 4,
+              "question": "报告文学的历史流变脉络。",
+              "points": 15,
+              "has_answer": true
+            }
+          ],
+          "section_score": 60
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "论述题（共50分，每题25分）",
+          "questions": [
+            {
+              "id": "847-2024-essay-01",
+              "number": 1,
+              "question": "李商隐对七律的作用。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2024-essay-02",
+              "number": 2,
+              "question": "鲁迅杂文在思想上和形式上的意义。",
+              "points": 25,
+              "has_answer": true
+            }
+          ],
+          "section_score": 50
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释(30分)",
+          "questions": [
+            {
+              "id": "847-2023-definition-01",
+              "number": 1,
+              "question": "汉魏风骨",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2023-definition-02",
+              "number": 2,
+              "question": "缘情说",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2023-definition-03",
+              "number": 3,
+              "question": "中国新诗派",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2023-definition-04",
+              "number": 4,
+              "question": "作者之死",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2023-definition-05",
+              "number": 5,
+              "question": "十八世纪“中国风”",
+              "points": 6,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、 简答题(60分)",
+          "questions": [
+            {
+              "id": "847-2023-short_answer-01",
+              "number": 1,
+              "question": "简述《左传》在叙事上的文学特色",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2023-short_answer-02",
+              "number": 2,
+              "question": "简述审美批评及其主要特征",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2023-short_answer-03",
+              "number": 3,
+              "question": "简述“新感觉派”的艺术特色",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2023-short_answer-04",
+              "number": 4,
+              "question": "简述中世纪西方骑士罗曼司的起源和主要成就",
+              "points": 15,
+              "has_answer": true
+            }
+          ],
+          "section_score": 60
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、论述题(60分)",
+          "questions": [
+            {
+              "id": "847-2023-essay-01",
+              "number": 1,
+              "question": "黛玉道:“正是这个道理。词句究竟还是末事,第一立意要紧。若意趣真了,连词句都不用修饰,自是好的,这叫做‘不以词害意’。”香菱笑道:“我只爱陆放翁的诗‘重帘不卷留香久,古砚微凹聚墨多’、说的真有趣!”黛玉道:“断不可只看这样的诗。你们因不知诗,所以见了这浅近的就爱,一入了这个格局,再学不出来的。你只听我说,你若真心要学,我这里有《王摩诘全集》,你且把他的五言律读一百首,细心揣摩透熟了,然后再读一二百首老杜的七言律诗,次再把李青莲的七言绝句读一二百首。肚子里先有了这三个人作了底子,然后再把陶渊明、应场、谢、阮、庾、鲍等人的一看。你又是一个极聪敏伶俐的人,不用一年的工夫,不愁不是诗翁了!”请根据上述材料,论述其中所蕴含的诗学观点。",
+              "points": 30,
+              "has_answer": true
+            },
+            {
+              "id": "847-2023-essay-02",
+              "number": 2,
+              "question": "赵树理《也算经验》(节选):“我既是个农民出身而又上过学校的人,自然是既不得不与农民说话,又不得不与知识分子说话。有时候从学校回到家乡,向乡间父老兄弟们谈起话来,一不留心,也往往带一点学生腔,可是一带出那等腔调,立时就要遭到他们的议论,碰惯了钉子就学了点乖,以后即使向他们介绍知识分子的话,也要设法把知识分子的话翻译成他们的话来说,时候久了就变成了习惯。”汪曾祺《自报家门》(节选):“我以为语言具有內容性。语言是小说的本性,不是外部的,不只是形式、是技巧。探索一个作者的气质、他的思想(他的生活态度,不是理念),必须由语言入手,并始终浸在作者的语言里。语言具有文化性。作品的语言映照出作者的全部文化修养。语言的美不在一个一个的句子,而在句与句之间的关系。包世臣论王羲之字,看来参差不齐,但如老翁携带幼孙,顾盼有情,痛痒相关。好的语言正当如此。语言像树,枝干内部液汁流转,一枝摇,百枝摇。语言像水,是不能切割的。一篇作品的语言,是一个有机的整体。”根据上述材料,论述赵树理和汪曾祺的文学语言观的异同和在文学史上的意义和价值。",
+              "points": 30,
+              "has_answer": true
+            }
+          ],
+          "section_score": 60
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释(共40分,每小题10分)",
+          "questions": [
+            {
+              "id": "847-2022-definition-01",
+              "number": 1,
+              "question": "文学作品的“构架——肌理”",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2022-definition-02",
+              "number": 2,
+              "question": "《等待戈多》",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2022-definition-03",
+              "number": 3,
+              "question": "爱美剧",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2022-definition-04",
+              "number": 4,
+              "question": "正始之音",
+              "points": 10,
+              "has_answer": true
+            }
+          ],
+          "section_score": 40
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简答题(共60分,每小题15分)",
+          "questions": [
+            {
+              "id": "847-2022-short_answer-01",
+              "number": 1,
+              "question": "莫里哀的《伪君子》的形象。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2022-short_answer-02",
+              "number": 2,
+              "question": "简述 20世纪西方表现主义文学的主要特点。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2022-short_answer-03",
+              "number": 3,
+              "question": "简述20世纪30年代现代主义文学思潮。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2022-short_answer-04",
+              "number": 4,
+              "question": "浅论朦胧诗论争。",
+              "points": 15,
+              "has_answer": true
+            }
+          ],
+          "section_score": 60
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、论述题(共50分,每小题 25 分)",
+          "questions": [
+            {
+              "id": "847-2022-essay-01",
+              "number": 1,
+              "question": "有人说,文学批评是一种文学表现的形式,是以业已存在的艺术为基础的艺术,依附于艺术,是对创造力的模仿;有人说,文学批评是一种思想和知识的解构,这种结构有自身存在的权利,不依附于所讨论的艺术,具有自身的独立性。结合你的阅读经验和相关理论进行论述。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2022-essay-02",
+              "number": 2,
+              "question": "论述柳永词的开拓之功。",
+              "points": 25,
+              "has_answer": true
+            }
+          ],
+          "section_score": 50
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释(共30分,每小题6分)",
+          "questions": [
+            {
+              "id": "847-2021-definition-01",
+              "number": 1,
+              "question": "诗分唐宋",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2021-definition-02",
+              "number": 2,
+              "question": "《论“文学是人学”》",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2021-definition-03",
+              "number": 3,
+              "question": "《德伯家的苔丝》",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2021-definition-04",
+              "number": 4,
+              "question": "浪漫主义",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2021-definition-05",
+              "number": 5,
+              "question": "陌生化",
+              "points": 6,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简答题（共60分，每小题15分）",
+          "questions": [
+            {
+              "id": "847-2021-short_answer-01",
+              "number": 1,
+              "question": "结合具体作品,谈谈你对赵树理“问题小说”的看法。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2021-short_answer-02",
+              "number": 2,
+              "question": "有人说汪曾祺是文体家,请结合具体作品,谈谈对此的看法。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2021-short_answer-03",
+              "number": 3,
+              "question": "请结合实例谈谈对意识流小说的理解与评价。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2021-short_answer-04",
+              "number": 4,
+              "question": "《神曲》原名为“commedia“,后人加上“神圣的”,名为《神圣的喜剧》,请解释为何称为“喜剧”。",
+              "points": 15,
+              "has_answer": true
+            }
+          ],
+          "section_score": 60
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、分析论述题(共60分,每小题30分,必做,不少于800字)",
+          "questions": [
+            {
+              "id": "847-2021-essay-01",
+              "number": 1,
+              "question": "如果你有一个机会,可以穿越回到过去,你会选择什么时间?什么地点?见到谁?你可以问一个问题,以解决文学史上的千古难题,你会问什么?",
+              "points": 30,
+              "has_answer": true
+            },
+            {
+              "id": "847-2021-essay-02",
+              "number": 2,
+              "question": "对于文学作品的接受和理解?有人认为“一千个读者就有一千个哈姆雷特”,有人认为应该尽量按照作品的原意解读作品。请结合阐释学和接受美学的相关理论,谈谈你对这个问题的看法。",
+              "points": 30,
+              "has_answer": true
+            }
+          ],
+          "section_score": 60
+        }
+      ],
+      "notes": [
+        "题集简答题标为共40分、每题15分，答案部分标为共60分、每题15分；按4题×15分记录。"
+      ]
+    },
+    {
+      "year": 2020,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释(每题6分,30分)",
+          "questions": [
+            {
+              "id": "847-2020-definition-01",
+              "number": 1,
+              "question": "沉郁顿挫",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2020-definition-02",
+              "number": 2,
+              "question": "创造社",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2020-definition-03",
+              "number": 3,
+              "question": "灵韵说",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2020-definition-04",
+              "number": 4,
+              "question": "莎士比亚问题剧",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2020-definition-05",
+              "number": 5,
+              "question": "哥特式小说",
+              "points": 6,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简答题(每题10分,共40分)",
+          "questions": [
+            {
+              "id": "847-2020-short_answer-01",
+              "number": 1,
+              "question": "结合实例简述建安诗风的表现风格。",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2020-short_answer-02",
+              "number": 2,
+              "question": "简述郭沫若的戏剧创作。",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2020-short_answer-03",
+              "number": 3,
+              "question": "简述对中国古代诗歌理论中意象范畴的理解。",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2020-short_answer-04",
+              "number": 4,
+              "question": "简述但丁《神曲》中思想的矛盾性。",
+              "points": 10,
+              "has_answer": true
+            }
+          ],
+          "section_score": 40
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、论述题(每题20分,共80分)",
+          "questions": [
+            {
+              "id": "847-2020-essay-01",
+              "number": 1,
+              "question": "谈谈对“明无词,词亡于明,词衰于明”观点的看法。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2020-essay-02",
+              "number": 2,
+              "question": "试述五四时期和解放区通俗小说的异同。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2020-essay-03",
+              "number": 3,
+              "question": "结合古代希腊悲剧作品,分析亚里士多德的悲剧观。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2020-essay-04",
+              "number": 4,
+              "question": "结合英国浪漫主义的基本思想,分析华兹华斯的诗歌《早春遣句》。\n我听见一千种混合的音调\n在树林里当我躺倚着的时候\n那样美好的情景里快乐的思潮\n竟把悲哀的思潮带上我心头\n通过我的感受\n大自然把人类的灵魂和她的杰作联接起来了\n这使我的心灵更悲伤地想起\n人又是怎样对待人的\n穿过樱草花丛\n在那绿荫之中\n长青花在编织它的花环\n我坚决相信每一枝花朵\n都在它所呼吸的空气里尽情享受\n鸟儿在我四周蹦跳雀跃\n它们的心意我可无从捉摸\n但即便是它们细微的动作\n也好象是一种激动的欢乐\n嫩枝萌芽伸展如扇\n要捕捉那轻快的微风\n我必须想到\n尽我之所能\n在那里正有着欢乐\n如果这种信念来自天启\n如果这就是大自然的神圣安排\n我还有什么理由悲叹\n人是怎样对待人的?",
+              "points": 20,
+              "has_answer": true
+            }
+          ],
+          "section_score": 80
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "fill_blank",
+          "title": "填空题",
+          "instruction": "一、填空(每题2分,共10分)",
+          "questions": [
+            {
+              "id": "847-2019-fill_blank-01",
+              "number": 1,
+              "question": "最早收录《孔雀东南飞》的诗歌总集是____。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2019-fill_blank-02",
+              "number": 2,
+              "question": "海德格尔“诗意地栖居”的说法源自____的诗作《在可爱的蓝色中闪烁着……》。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2019-fill_blank-03",
+              "number": 3,
+              "question": "作为初期象征主义诗歌的探索者，李金发的第一部象征主义诗集____。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2019-fill_blank-04",
+              "number": 4,
+              "question": "“十七年”的戏剧创作中，采用“人像展览式”结构形式的优秀话剧是____。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2019-fill_blank-05",
+              "number": 5,
+              "question": "“登山则情满于山，观海则意溢于海”出自____。",
+              "points": 2,
+              "has_answer": true
+            }
+          ],
+          "section_score": 10
+        },
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "二、名词解释(30分,每题6分)",
+          "questions": [
+            {
+              "id": "847-2019-definition-01",
+              "number": 1,
+              "question": "左思风力",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2019-definition-02",
+              "number": 2,
+              "question": "公安派",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2019-definition-03",
+              "number": 3,
+              "question": "九叶诗派",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2019-definition-04",
+              "number": 4,
+              "question": "斯宾塞诗节",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2019-definition-05",
+              "number": 5,
+              "question": "优美与崇高(以康德的说法为据)",
+              "points": 6,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "三、简答题(每题15分,共60分)",
+          "questions": [
+            {
+              "id": "847-2019-short_answer-01",
+              "number": 1,
+              "question": "简述元杂剧的形式特点。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2019-short_answer-02",
+              "number": 2,
+              "question": "简述 20世纪英美新批评的理论观点和常用术语。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2019-short_answer-03",
+              "number": 3,
+              "question": "简述茅盾社会分析小说的特色。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2019-short_answer-04",
+              "number": 4,
+              "question": "简述莎士比亚悲剧《麦克白》中的女巫形象。",
+              "points": 15,
+              "has_answer": true
+            }
+          ],
+          "section_score": 60
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "四、论述题(4题选做2题,每题25分,共50分)",
+          "questions": [
+            {
+              "id": "847-2019-essay-01",
+              "number": 1,
+              "question": "有人说辛弃疾的词“掉书袋”,请结合具体作品,谈谈你的看法。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2019-essay-02",
+              "number": 2,
+              "question": "以3-4部作品为例,谈谈欧美“元小说”的特点。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2019-essay-03",
+              "number": 3,
+              "question": "结合具体作品,谈谈你对赵树理“问题小说”的理解及其特色。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2019-essay-04",
+              "number": 4,
+              "question": "谈谈你对互文性的理解,并举例说明如何在分析作品中运用。",
+              "points": 25,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 2,
+            "mandatory_numbers": []
+          },
+          "section_score": 50
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "fill_blank",
+          "title": "填空题",
+          "instruction": "一、填空(每题2分,共10分)",
+          "questions": [
+            {
+              "id": "847-2018-fill_blank-01",
+              "number": 1,
+              "question": "“点铁成金”说是宋代____提出的诗歌创作理论。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2018-fill_blank-02",
+              "number": 2,
+              "question": "尚仲贤的杂剧《柳毅传书》取材于唐代作家____的传奇《柳毅传》。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2018-fill_blank-03",
+              "number": 3,
+              "question": "1922年提出新诗格律化的“三美”主张的是诗人____。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2018-fill_blank-04",
+              "number": 4,
+              "question": "“理论是灰色的，生命之树常青”这句引文出自____（某虚构人物）之口。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2018-fill_blank-05",
+              "number": 5,
+              "question": "以《民间故事形态学》（又译《故事形态学》）一书推动叙事学研究的俄国文论家、民俗学家是____。",
+              "points": 2,
+              "has_answer": true
+            }
+          ],
+          "section_score": 10
+        },
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "二、名词解释(30分,每题6分)",
+          "questions": [
+            {
+              "id": "847-2018-definition-01",
+              "number": 1,
+              "question": "后七子",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2018-definition-02",
+              "number": 2,
+              "question": "“三个崛起”",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2018-definition-03",
+              "number": 3,
+              "question": "无目的合目的性(康德)",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2018-definition-04",
+              "number": 4,
+              "question": "莎士比亚问题剧",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2018-definition-05",
+              "number": 5,
+              "question": "意图谬见(维姆萨特与比尔兹利)",
+              "points": 6,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "三、简答题(每题15分,共60分)",
+          "questions": [
+            {
+              "id": "847-2018-short_answer-01",
+              "number": 1,
+              "question": "简述《西游记》的成书经过。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2018-short_answer-02",
+              "number": 2,
+              "question": "结合具体作品,简述汪曾祺在80年代初期小说的创作特色。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2018-short_answer-03",
+              "number": 3,
+              "question": "请挑选二十世纪某一西方诗歌流派,并简述其形式和主题方面的特征。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2018-short_answer-04",
+              "number": 4,
+              "question": "说说伽达默尔“视域融合一效果历史”理论的基本内涵。",
+              "points": 15,
+              "has_answer": true
+            }
+          ],
+          "section_score": 60
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "四、论述题(4题选做2题,每题25分,共50分)",
+          "questions": [
+            {
+              "id": "847-2018-essay-01",
+              "number": 1,
+              "question": "李清照提出词“别是一家”,你怎么看待这个命题?",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2018-essay-02",
+              "number": 2,
+              "question": "请谈谈你对“没有晚清,何来五四”这一提法的理解。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2018-essay-03",
+              "number": 3,
+              "question": "《小说的兴起》中,伊恩·瓦特提出了“形式现实主义”这一概念,请论述这一概念的内涵,并以18和19 世纪欧洲小说(三到四部)为例,勾勒“形式现实主义”这段时期从萌芽到勃兴的历史。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2018-essay-04",
+              "number": 4,
+              "question": "请就艾略特下面这段话说说你的理解和评价:大多数人只在诗里鉴赏真挚的感情的表现,一部分人能鉴赏技巧的卓越,但很少有人知道什么时候有意义重大的感情的表现,这种感情的生命是在诗中,不是在诗人的历史中,艺术的感情是非个人的。",
+              "points": 25,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 2,
+            "mandatory_numbers": []
+          },
+          "section_score": 50
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "fill_blank",
+          "title": "填空题",
+          "instruction": "一、填空(每题2分,共10分)",
+          "questions": [
+            {
+              "id": "847-2017-fill_blank-01",
+              "number": 1,
+              "question": "提出文学研究对象是“文学性”而非“文学”的语言学家是____。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2017-fill_blank-02",
+              "number": 2,
+              "question": "宋初诗坛有三大流派，各有不同诗风，分别是“白体”“西昆体”和____。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2017-fill_blank-03",
+              "number": 3,
+              "question": "王实甫的《西厢记》取材于唐代传奇____。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2017-fill_blank-04",
+              "number": 4,
+              "question": "格非获茅盾文学奖的长篇小说是____。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2017-fill_blank-05",
+              "number": 5,
+              "question": "弥尔顿的《失乐园》的诗体是____，以不押韵的五音步抑扬格为特点。",
+              "points": 2,
+              "has_answer": true
+            }
+          ],
+          "section_score": 10
+        },
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "二、名词解释(30分,每题6分)",
+          "questions": [
+            {
+              "id": "847-2017-definition-01",
+              "number": 1,
+              "question": "“隔”与“不隔”说",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2017-definition-02",
+              "number": 2,
+              "question": "韩孟诗派",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2017-definition-03",
+              "number": 3,
+              "question": "自然主义",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2017-definition-04",
+              "number": 4,
+              "question": "寻根文学",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2017-definition-05",
+              "number": 5,
+              "question": "易安体",
+              "points": 6,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "三、简答题(每题15分,共60分)",
+          "questions": [
+            {
+              "id": "847-2017-short_answer-01",
+              "number": 1,
+              "question": "简述韦勒克的“文学内部的研究”内容。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2017-short_answer-02",
+              "number": 2,
+              "question": "简述《红楼梦》的悲剧意蕴。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2017-short_answer-03",
+              "number": 3,
+              "question": "简述茅盾长篇小说《子夜》的新文学史地位。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2017-short_answer-04",
+              "number": 4,
+              "question": "华兹华斯在1800版的《抒情民谣》序言部分提出的诗歌理论,成为了浪漫主义的宣言,请简述序言中的诗学思想,并说明其在英国浪漫主义诗人作品中的体现。",
+              "points": 15,
+              "has_answer": true
+            }
+          ],
+          "section_score": 60
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "四、论述题(4题选做2题,每题25分,共50分)",
+          "questions": [
+            {
+              "id": "847-2017-essay-01",
+              "number": 1,
+              "question": "有学者认为,中西方文学理论各有其内在逻辑和外在语境,应分别命名为“中国文论”和“西方诗学”,结合你的中西方文学理论学习见闻,谈谈你的看法。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2017-essay-02",
+              "number": 2,
+              "question": "结合作品,论述苏轼的“以诗为词”。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2017-essay-03",
+              "number": 3,
+              "question": "谈谈你对新文学主张的看法。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2017-essay-04",
+              "number": 4,
+              "question": "结合列奥塔、詹明信、哈贝马斯的理论,论述后现代主义文学的特点。列举两个后现代文学的代表作(1945年以来的英、法或其他西语小说),并结合作品谈谈其主题和形式是如何体现后现代主义文学特点的。",
+              "points": 25,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 2,
+            "mandatory_numbers": []
+          },
+          "section_score": 50
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "fill_blank",
+          "title": "填空题",
+          "instruction": "一、填空(每题2分,共10分)",
+          "questions": [
+            {
+              "id": "847-2016-fill_blank-01",
+              "number": 1,
+              "question": "汤显祖《邯郸记》取材于____的____。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2016-fill_blank-02",
+              "number": 2,
+              "question": "浙西词派“家白石而户玉田”中的白石是____，玉田是____。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2016-fill_blank-03",
+              "number": 3,
+              "question": "“国语的文学，文学的国语”是由____提出来的。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2016-fill_blank-04",
+              "number": 4,
+              "question": "巴赫金用____来形容陀思妥耶夫斯基的诗学特征。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2016-fill_blank-05",
+              "number": 5,
+              "question": "泰戈尔因为____获得诺贝尔奖。",
+              "points": 2,
+              "has_answer": true
+            }
+          ],
+          "section_score": 10
+        },
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "二、名词解释(30分,每题6分)",
+          "questions": [
+            {
+              "id": "847-2016-definition-01",
+              "number": 1,
+              "question": "玄言诗",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2016-definition-02",
+              "number": 2,
+              "question": "河岳英灵集",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2016-definition-03",
+              "number": 3,
+              "question": "文学研究会",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2016-definition-04",
+              "number": 4,
+              "question": "陌生化",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2016-definition-05",
+              "number": 5,
+              "question": "日本私小说",
+              "points": 6,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "三、简答题(每题15分,共60分)",
+          "questions": [
+            {
+              "id": "847-2016-short_answer-01",
+              "number": 1,
+              "question": "公安派的代表人物及理论主张。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2016-short_answer-02",
+              "number": 2,
+              "question": "结合具体作品分析汪曾祺的小说特点。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2016-short_answer-03",
+              "number": 3,
+              "question": "分析柏拉图和亚里士多德对“诗”的态度的异同。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2016-short_answer-04",
+              "number": 4,
+              "question": "分析荣格“集体无意识”和弗洛伊德的无意识的异同。",
+              "points": 15,
+              "has_answer": true
+            }
+          ],
+          "section_score": 60
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "四、论述题(4题选做2题,每题25分,共50分)",
+          "questions": [
+            {
+              "id": "847-2016-essay-01",
+              "number": 1,
+              "question": "结合具体作品,分析《庄子》和《韩非子》寓言故事的差异。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2016-essay-02",
+              "number": 2,
+              "question": "结合具体作品,分析沈从文笔下的城市人和乡下人的不同。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2016-essay-03",
+              "number": 3,
+              "question": "雅文学和俗文学分别是什么?请分析他们之间的关系。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2016-essay-04",
+              "number": 4,
+              "question": "哈姆雷特和堂吉诃德作为两个典型的人文主义形象一直广受关注,海涅第一次把两者联系起来,探讨理想与现实,思想与行为的关系,屠格涅夫在《哈姆雷特与堂吉诃德》中提出,这两个典型体现着人类天性中两个根本对立的特性。结合你的阅读感受,谈谈你如何理解和评价这两种比较。",
+              "points": 25,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 2,
+            "mandatory_numbers": []
+          },
+          "section_score": 50
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "fill_blank",
+          "title": "填空题",
+          "instruction": "一、填空(每题2分,共10分)",
+          "questions": [
+            {
+              "id": "847-2015-fill_blank-01",
+              "number": 1,
+              "question": "白朴杂剧《梧桐雨》的命名取自于白居易《长恨歌》中的诗句____。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2015-fill_blank-02",
+              "number": 2,
+              "question": "李清照的词因其独特的艺术风格而被称为____。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2015-fill_blank-03",
+              "number": 3,
+              "question": "吴荪甫是茅盾先生创作于1930年代的著名长篇小说____的主人公。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2015-fill_blank-04",
+              "number": 4,
+              "question": "意大利学者维柯在他于1725年出版的代表作____中提出了“诗性智慧”的重要概念。",
+              "points": 2,
+              "has_answer": true
+            },
+            {
+              "id": "847-2015-fill_blank-05",
+              "number": 5,
+              "question": "我国1957年发表《论“文学是人学”》论文的学者是____。",
+              "points": 2,
+              "has_answer": true
+            }
+          ],
+          "section_score": 10
+        },
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "二、名词解释(30分,每题6分)",
+          "questions": [
+            {
+              "id": "847-2015-definition-01",
+              "number": 1,
+              "question": "西昆体",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2015-definition-02",
+              "number": 2,
+              "question": "临川四梦",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2015-definition-03",
+              "number": 3,
+              "question": "伤痕文学",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2015-definition-04",
+              "number": 4,
+              "question": "心灵辩证法",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2015-definition-05",
+              "number": 5,
+              "question": "净化说(陶冶说)",
+              "points": 6,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "三、简答题(每题15分,共60分)",
+          "questions": [
+            {
+              "id": "847-2015-short_answer-01",
+              "number": 1,
+              "question": "简述《聊斋志异》中狐鬼世界的意蕴内涵。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2015-short_answer-02",
+              "number": 2,
+              "question": "何谓赵树理方向。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2015-short_answer-03",
+              "number": 3,
+              "question": "简述卢梭《新爱洛绮丝》中情感和伦理的关系。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2015-short_answer-04",
+              "number": 4,
+              "question": "如何理解文学经典。",
+              "points": 15,
+              "has_answer": false
+            }
+          ],
+          "section_score": 60
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "四、论述题(4题选做2题,每题25分,共50分)",
+          "questions": [
+            {
+              "id": "847-2015-essay-01",
+              "number": 1,
+              "question": "举例说明李商隐诗歌的艺术特征。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2015-essay-02",
+              "number": 2,
+              "question": "对于中国大陆上世纪80年代的“先锋文学”,请谈谈你的理解。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2015-essay-03",
+              "number": 3,
+              "question": "小说是时间性的艺术,而西方现代小说在叙事上质疑和颠覆了传统的时间观念。你怎么理解这个问题?试以《追忆似水年华》、《尤利西斯》、《达洛维夫人》、《魔山》中的一部或你所熟悉的其他西方现代经典小说为例对此进行阐述。",
+              "points": 25,
+              "has_answer": true
+            },
+            {
+              "id": "847-2015-essay-04",
+              "number": 4,
+              "question": "结合具体作品示例,阐释文学的审美属性。",
+              "points": 25,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 2,
+            "mandatory_numbers": []
+          },
+          "section_score": 50
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释(30分,每题5分)",
+          "questions": [
+            {
+              "id": "847-2014-definition-01",
+              "number": 1,
+              "question": "威塞克斯小说",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2014-definition-02",
+              "number": 2,
+              "question": "十四行诗",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2014-definition-03",
+              "number": 3,
+              "question": "意境",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2014-definition-04",
+              "number": 4,
+              "question": "阳湖派",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2014-definition-05",
+              "number": 5,
+              "question": "新传奇",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2014-definition-06",
+              "number": 6,
+              "question": "期待视野",
+              "points": 5,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 6,
+            "mandatory_numbers": []
+          },
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简答题(30分,4选3,每题10分)",
+          "questions": [
+            {
+              "id": "847-2014-short_answer-01",
+              "number": 1,
+              "question": "萧红的文学特色是什么?",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2014-short_answer-02",
+              "number": 2,
+              "question": "简述章回体小说的主要特点和发展概况。",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2014-short_answer-03",
+              "number": 3,
+              "question": "《安娜卡列尼娜》结构上有何特点?",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2014-short_answer-04",
+              "number": 4,
+              "question": "简述文学批评的基本类型。",
+              "points": 10,
+              "has_answer": false
+            }
+          ],
+          "selection": {
+            "required_count": 3,
+            "mandatory_numbers": []
+          },
+          "section_score": 30
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、论述题(6题选做3题,每题30分,共90分)",
+          "questions": [
+            {
+              "id": "847-2014-essay-01",
+              "number": 1,
+              "question": "赵树理,汪曾祺小说与传统文化及现代思想关系是什么?",
+              "points": 30,
+              "has_answer": true
+            },
+            {
+              "id": "847-2014-essay-02",
+              "number": 2,
+              "question": "分析里尔克的诗《豹》。",
+              "points": 30,
+              "has_answer": true
+            },
+            {
+              "id": "847-2014-essay-03",
+              "number": 3,
+              "question": "古代重要的文学总集有哪些(诗词文各举一种)其各自的特点是什么?",
+              "points": 30,
+              "has_answer": true
+            },
+            {
+              "id": "847-2014-essay-04",
+              "number": 4,
+              "question": "你认为美国当代文艺学家艾布拉姆斯在《镜与灯》艺术中提出的文学四要素能否继续概括今天的文学发展实际。请详述你的理由。",
+              "points": 30,
+              "has_answer": true
+            },
+            {
+              "id": "847-2014-essay-05",
+              "number": 5,
+              "question": "从文学角度（小说叙事结构、话语特色、修辞效果）论述《边城》和《围城》的成就。",
+              "points": 30,
+              "has_answer": true
+            },
+            {
+              "id": "847-2014-essay-06",
+              "number": 6,
+              "question": "标点下面的文字,并分析其内容主旨。标点在本文中进行,勿另抄题,分析在本文以下位置进行。人以诗名,诗尤以人名。唐大家若李、杜、韩及昌谷、玉溪;及宋、元,眉山、涪陵、遗山,当代吴娄东,皆诗与人为一,人外无诗,诗外无人,其面目也完。益阳汤鹏,海秋其字,有诗三千余篇,艾而存之二千余篇,评者无虑数十家,最后属龚巩柞一言,巩诈亦一言而已,曰:完。何以谓之完也?海秋心迹尽在是,所欲言者在是,所不欲言而卒不能言在是,所不欲言而竟不言,于所不言求其言亦在是。要不肯持撸他人之言以为己言,任举一篇,无论识与不识,曰:此汤益阳之诗。",
+              "points": 30,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 3,
+            "mandatory_numbers": []
+          },
+          "section_score": 90
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释(选做4题,每题6分,共24分)",
+          "questions": [
+            {
+              "id": "847-2013-definition-01",
+              "number": 1,
+              "question": "万叶集",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2013-definition-02",
+              "number": 2,
+              "question": "自然主义",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2013-definition-03",
+              "number": 3,
+              "question": "诗界革命",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2013-definition-04",
+              "number": 4,
+              "question": "互文性",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2013-definition-05",
+              "number": 5,
+              "question": "南渡四大家",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2013-definition-06",
+              "number": 6,
+              "question": "性灵说",
+              "points": 6,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 4,
+            "mandatory_numbers": []
+          },
+          "section_score": 24
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简答题(选做3题,每题12分)",
+          "questions": [
+            {
+              "id": "847-2013-short_answer-01",
+              "number": 1,
+              "question": "简述你对《奥德赛》中奥德修斯形象的理解。",
+              "points": 12,
+              "has_answer": true
+            },
+            {
+              "id": "847-2013-short_answer-02",
+              "number": 2,
+              "question": "简述卢梭《新爱洛依丝》对欧洲浪漫主义运动的意义。",
+              "points": 12,
+              "has_answer": true
+            },
+            {
+              "id": "847-2013-short_answer-03",
+              "number": 3,
+              "question": "史记与汉书在文学成就上有何异同。",
+              "points": 12,
+              "has_answer": true
+            },
+            {
+              "id": "847-2013-short_answer-04",
+              "number": 4,
+              "question": "简述文学理论,文学批评和文学史的关系。",
+              "points": 12,
+              "has_answer": true
+            },
+            {
+              "id": "847-2013-short_answer-05",
+              "number": 5,
+              "question": "1940年代中国沦陷区“剧场戏剧”繁荣的原因。",
+              "points": 12,
+              "has_answer": true
+            },
+            {
+              "id": "847-2013-short_answer-06",
+              "number": 6,
+              "question": "老舍的作品在中国现代小说在艺术发展中的突出贡献。",
+              "points": 12,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 3,
+            "mandatory_numbers": []
+          },
+          "section_score": 36
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、论述题(选做3题,每题30分,共90分)",
+          "questions": [
+            {
+              "id": "847-2013-essay-01",
+              "number": 1,
+              "question": "陶渊明《饮酒》诗序云:余闲居寡欢,兼比夜已长,偶有名酒,无夕不饮,顾影独\n尽。忽焉复醉。既醉之后,辄题数句以自娱。《五柳先生传》亦云:“常著文章自娱,颇\n示己志”。你如何认识他的这些自述。",
+              "points": 30,
+              "has_answer": true
+            },
+            {
+              "id": "847-2013-essay-02",
+              "number": 2,
+              "question": "请简析勃洛克诗歌《黑夜,街道,路灯,药房》。\n黑夜,街道,路灯,药房。\n莫名的昏暗灯光。\n哪怕再活四分之一个世纪,\n一切仍将如此,没有终场。\n死去,还要重新开始,\n一切循环往复,保持原样。\n黑夜,运河上冻结的波纹,\n街道,路灯,药房。",
+              "points": 30,
+              "has_answer": true
+            },
+            {
+              "id": "847-2013-essay-03",
+              "number": 3,
+              "question": "结合具体文学作品和文学史现象阐述文学经典的形成特点和价值。",
+              "points": 30,
+              "has_answer": true
+            },
+            {
+              "id": "847-2013-essay-04",
+              "number": 4,
+              "question": "文学作品在阅读接受的过程,读者是如何发挥自己的主观能动性的,结合具体作品\n加以阐述。",
+              "points": 30,
+              "has_answer": false
+            },
+            {
+              "id": "847-2013-essay-05",
+              "number": 5,
+              "question": "鲁迅一再申明,他不希望青年读他的《野草》——野草只属于他自己。请结合《野\n草》中的具体作品论述鲁迅为什么要如此申明。",
+              "points": 30,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 3,
+            "mandatory_numbers": []
+          },
+          "section_score": 90
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释(30分,每题5分)",
+          "questions": [
+            {
+              "id": "847-2012-definition-01",
+              "number": 1,
+              "question": "江湖诗派",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2012-definition-02",
+              "number": 2,
+              "question": "竟陵派",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2012-definition-03",
+              "number": 3,
+              "question": "“人的文学”",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2012-definition-04",
+              "number": 4,
+              "question": "鸳鸯蝴蝶派",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2012-definition-05",
+              "number": 5,
+              "question": "枕草子",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2012-definition-06",
+              "number": 6,
+              "question": "百科全书派",
+              "points": 5,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简答题(50分,第一、二题各15分,第三、四题各10分)",
+          "questions": [
+            {
+              "id": "847-2012-short_answer-01",
+              "number": 1,
+              "question": "略述先秦政论散文的发展。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2012-short_answer-02",
+              "number": 2,
+              "question": "谈谈你对马尔克斯《百年孤独》中“百年”和“孤独”的理解。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2012-short_answer-03",
+              "number": 3,
+              "question": "沈从文的文学观念。",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2012-short_answer-04",
+              "number": 4,
+              "question": "什么是文学的惯例?惯例的文学观念有什么意义?",
+              "points": 10,
+              "has_answer": false
+            }
+          ],
+          "section_score": 50
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、论述题(70分,第一题30分,必做;第二、三、四题选做两题,每题20分)",
+          "questions": [
+            {
+              "id": "847-2012-essay-01",
+              "number": 1,
+              "question": "什么是文学接受过程中的“共鸣”?就文学接受主体而言,产生文学“共鸣”的原\n因有哪些?",
+              "points": 30,
+              "has_answer": true
+            },
+            {
+              "id": "847-2012-essay-02",
+              "number": 2,
+              "question": "胡适将唐宋词分文歌者的词、诗人的词、词匠的词三个时期,谈谈你的看法。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2012-essay-03",
+              "number": 3,
+              "question": "结合你熟悉的作家作品,谈谈对都市文学的理解。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2012-essay-04",
+              "number": 4,
+              "question": "分析波德莱尔的诗歌《给一位交臂而过的妇女》。\n大街在我的周围震耳欲聋地喧嚷。\n走过一位穿重孝、显出严峻的哀愁、\n瘦长苗条的妇女,用一只美丽的手\n摇摇地撩起她那饰着花边的裙裳;\n轻捷而高贵,露出宛如雕像的小腿。\n从她那像孕育着风暴的铅色天空\n一样的眼中,我像狂妄者浑身颤动,\n畅饮销魂的欢乐和那迷人的优美。\n电光一闪………随后是黑夜!——用你的一瞥\n突然使我如获重生的、消逝的丽人,\n难道除了在来世,就不能再见到你?\n去了!远了!太迟了!也许永远不可能!\n因为,今后的我们,彼此都行踪不明,\n尽管你已经知道我曾经对你钟情!",
+              "points": 20,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 3,
+            "mandatory_numbers": [
+              1
+            ]
+          },
+          "section_score": 70
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释(30分,每题5分)",
+          "questions": [
+            {
+              "id": "847-2011-definition-01",
+              "number": 1,
+              "question": "昭明文选",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2011-definition-02",
+              "number": 2,
+              "question": "常州词派",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2011-definition-03",
+              "number": 3,
+              "question": "新月诗派",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2011-definition-04",
+              "number": 4,
+              "question": "九叶诗人",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2011-definition-05",
+              "number": 5,
+              "question": "“大学才子派”",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2011-definition-06",
+              "number": 6,
+              "question": "俳句",
+              "points": 5,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简答题(50分,第一、二题各15分,第三、四题各10分)",
+          "questions": [
+            {
+              "id": "847-2011-short_answer-01",
+              "number": 1,
+              "question": "简要分析《左传》的文学性。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2011-short_answer-02",
+              "number": 2,
+              "question": "托尔斯泰《战争与和平》中的皮埃尔・别祖霍夫是一个怎样的形象?",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2011-short_answer-03",
+              "number": 3,
+              "question": "简述曹禺《雷雨》的主题。",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2011-short_answer-04",
+              "number": 4,
+              "question": "什么是文学批评?",
+              "points": 10,
+              "has_answer": false
+            }
+          ],
+          "section_score": 50
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、论述题(70分,第一题30分,必做;第二、三、四题选做两题,每题20分)",
+          "questions": [
+            {
+              "id": "847-2011-essay-01",
+              "number": 1,
+              "question": "结合文学作品的具体实例,阐释审美意象的基本特征。",
+              "points": 30,
+              "has_answer": true
+            },
+            {
+              "id": "847-2011-essay-02",
+              "number": 2,
+              "question": "陈延焯《白雨斋词话》评周邦彦“前收苏、秦之终,复开姜、史之始”,请谈谈你的看法。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2011-essay-03",
+              "number": 3,
+              "question": "结合具体作品阐述欧美表现主义戏剧的基本特征。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2011-essay-04",
+              "number": 4,
+              "question": "请联系鲁迅、沈从文的小说创作,论述赵树理1940年代的小说创作的特色和意义。",
+              "points": 20,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 3,
+            "mandatory_numbers": [
+              1
+            ]
+          },
+          "section_score": 70
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释(30分,每题5分)",
+          "questions": [
+            {
+              "id": "847-2010-definition-01",
+              "number": 1,
+              "question": "枚马",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2010-definition-02",
+              "number": 2,
+              "question": "玉台新咏",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2010-definition-03",
+              "number": 3,
+              "question": "革命历史小说",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2010-definition-04",
+              "number": 4,
+              "question": "《战国策》派",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2010-definition-05",
+              "number": 5,
+              "question": "古希腊悲剧",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2010-definition-06",
+              "number": 6,
+              "question": "《吉檀迦利》",
+              "points": 5,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简答题(50分,第一、二题各15分,第三、四题各10分)",
+          "questions": [
+            {
+              "id": "847-2010-short_answer-01",
+              "number": 1,
+              "question": "介绍两个清代诗派并做简要评论。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2010-short_answer-02",
+              "number": 2,
+              "question": "福克纳《喧哗与骚动》中的昆丁是怎么样的一个人物形象?",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2010-short_answer-03",
+              "number": 3,
+              "question": "简论茅盾的小说成就。",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2010-short_answer-04",
+              "number": 4,
+              "question": "作为文学体裁之一的诗的主要特征是什么?",
+              "points": 10,
+              "has_answer": false
+            }
+          ],
+          "section_score": 50
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、论述题(70分,第一题30分,必做;第二、三、四题选做两题,每题20分)",
+          "questions": [
+            {
+              "id": "847-2010-essay-01",
+              "number": 1,
+              "question": "以具体的作家、作品为例,论述现实主义文学的主要特色。",
+              "points": 30,
+              "has_answer": false
+            },
+            {
+              "id": "847-2010-essay-02",
+              "number": 2,
+              "question": "谈谈你对李清照“别是一家”的词学观的理解。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2010-essay-03",
+              "number": 3,
+              "question": "试析陀思妥耶夫斯基小说的戏剧化特征。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2010-essay-04",
+              "number": 4,
+              "question": "以你熟悉的作家、作品为例,谈谈你对“寻根”文学的认识。",
+              "points": 20,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 3,
+            "mandatory_numbers": [
+              1
+            ]
+          },
+          "section_score": 70
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释(30分,每题5分)",
+          "questions": [
+            {
+              "id": "847-2009-definition-01",
+              "number": 1,
+              "question": "乐府",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2009-definition-02",
+              "number": 2,
+              "question": "燕乐",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2009-definition-03",
+              "number": 3,
+              "question": "创造社",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2009-definition-04",
+              "number": 4,
+              "question": "意识流小说",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2009-definition-05",
+              "number": 5,
+              "question": "存在主义文学",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2009-definition-06",
+              "number": 6,
+              "question": "十二月党人",
+              "points": 5,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简单题(50分,第一、二题各15分,第三、四题各10分)",
+          "questions": [
+            {
+              "id": "847-2009-short_answer-01",
+              "number": 1,
+              "question": "试举一个明代的诗派并做简要评论。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2009-short_answer-02",
+              "number": 2,
+              "question": "简析《雪国》中驹子的形象。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2009-short_answer-03",
+              "number": 3,
+              "question": "简述“文学研究会”的文学主张、主要作品及其风格。",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2009-short_answer-04",
+              "number": 4,
+              "question": "意境的基本特征是什么。",
+              "points": 10,
+              "has_answer": true
+            }
+          ],
+          "section_score": 50
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、论述题(70分,第一题30分,必做;第二、三、四题选做两题,每题20分)",
+          "questions": [
+            {
+              "id": "847-2009-essay-01",
+              "number": 1,
+              "question": "为什么说文学是一种审美意识形态?试以具体文学作品为例,说明其审美性与意识形态性的内在关系。",
+              "points": 30,
+              "has_answer": false
+            },
+            {
+              "id": "847-2009-essay-02",
+              "number": 2,
+              "question": "有学者将建安时期称为“文的自觉”时代,请谈谈你的理解。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2009-essay-03",
+              "number": 3,
+              "question": "谈谈拉斯科尔尼科夫的“理论”的实质以及作者对这一理论的态度。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2009-essay-04",
+              "number": 4,
+              "question": "试论“人的文学”提出的文化语境。",
+              "points": 20,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 3,
+            "mandatory_numbers": [
+              1
+            ]
+          },
+          "section_score": 70
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释(30分,每题5分)",
+          "questions": [
+            {
+              "id": "847-2008-definition-01",
+              "number": 1,
+              "question": "楚辞",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2008-definition-02",
+              "number": 2,
+              "question": "临川四梦",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2008-definition-03",
+              "number": 3,
+              "question": "新月派",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2008-definition-04",
+              "number": 4,
+              "question": "新写实小说",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2008-definition-05",
+              "number": 5,
+              "question": "俳句",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2008-definition-06",
+              "number": 6,
+              "question": "七星诗社",
+              "points": 5,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简答题(50分,第一、二题各15分,第三、四题各10分)",
+          "questions": [
+            {
+              "id": "847-2008-short_answer-01",
+              "number": 1,
+              "question": "结合具体作品简要论述汉乐府民歌的艺术特色。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2008-short_answer-02",
+              "number": 2,
+              "question": "艾略特《荒原》在艺术形式上体现了哪些象征主义特征?",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2008-short_answer-03",
+              "number": 3,
+              "question": "简述创造社的文学主张、主要作品及其风格。",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2008-short_answer-04",
+              "number": 4,
+              "question": "小说作为一种文学样式的基本特征是什么?",
+              "points": 10,
+              "has_answer": false
+            }
+          ],
+          "section_score": 50
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、论述题(70分,第一题30分,必做;第二、三、四题选做两题,每题20分)",
+          "questions": [
+            {
+              "id": "847-2008-essay-01",
+              "number": 1,
+              "question": "与生活真实、科学真实相比,艺术真实具有哪些基本特征?请联系文学创造实例从理论上阐述之。",
+              "points": 30,
+              "has_answer": true
+            },
+            {
+              "id": "847-2008-essay-02",
+              "number": 2,
+              "question": "谈谈你对李清照“别是一家”词学观的看法。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2008-essay-03",
+              "number": 3,
+              "question": "试论陀思妥耶夫斯基小说对俄国文学传统的继承和突破。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2008-essay-04",
+              "number": 4,
+              "question": "试论 20世纪80年代中国文学的主要特征。",
+              "points": 20,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 3,
+            "mandatory_numbers": [
+              1
+            ]
+          },
+          "section_score": 70
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释(30分,每题5分)",
+          "questions": [
+            {
+              "id": "847-2007-definition-01",
+              "number": 1,
+              "question": "诗六义",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2007-definition-02",
+              "number": 2,
+              "question": "三言二拍",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2007-definition-03",
+              "number": 3,
+              "question": "左联",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2007-definition-04",
+              "number": 4,
+              "question": "伤痕文学",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2007-definition-05",
+              "number": 5,
+              "question": "《吉尔伽美什》",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2007-definition-06",
+              "number": 6,
+              "question": "巴洛克文学",
+              "points": 5,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简答题(50分,第一、二题每题15分,第三、四题每题10分)",
+          "questions": [
+            {
+              "id": "847-2007-short_answer-01",
+              "number": 1,
+              "question": "简述南北朝诗歌创作大势。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2007-short_answer-02",
+              "number": 2,
+              "question": "结合具体作品论述欧洲启蒙文学的特点。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2007-short_answer-03",
+              "number": 3,
+              "question": "简述文学研究会的文学主张及其主要风格。",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2007-short_answer-04",
+              "number": 4,
+              "question": "什么是“陌生化”?陌生化对于文学创造或文学话语有何意义?",
+              "points": 10,
+              "has_answer": true
+            }
+          ],
+          "section_score": 50
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、论述题(70分,第一题30分,必做;第二、三、四题选做二题,每题20分)",
+          "questions": [
+            {
+              "id": "847-2007-essay-01",
+              "number": 1,
+              "question": "谈谈你对“文学是现实(世界)的再现”这一命题的理解和评价。",
+              "points": 30,
+              "has_answer": false
+            },
+            {
+              "id": "847-2007-essay-02",
+              "number": 2,
+              "question": "谈谈你对苏轼“以诗为词”的看法。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2007-essay-03",
+              "number": 3,
+              "question": "试论西方现代主义文学的基本特征。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2007-essay-04",
+              "number": 4,
+              "question": "试论 20世纪90年代中国文学的主要特征。",
+              "points": 20,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 3,
+            "mandatory_numbers": [
+              1
+            ]
+          },
+          "section_score": 70
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释(30分,每题5分)",
+          "questions": [
+            {
+              "id": "847-2006-definition-01",
+              "number": 1,
+              "question": "传奇",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2006-definition-02",
+              "number": 2,
+              "question": "拟话本",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2006-definition-03",
+              "number": 3,
+              "question": "九叶诗派",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2006-definition-04",
+              "number": 4,
+              "question": "寻根文学",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2006-definition-05",
+              "number": 5,
+              "question": "《一千零一夜》",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2006-definition-06",
+              "number": 6,
+              "question": "“狂飙突进运动”",
+              "points": 5,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简答题(50分,第一、二题每题15分,第三、四题每题10分)",
+          "questions": [
+            {
+              "id": "847-2006-short_answer-01",
+              "number": 1,
+              "question": "比较高适与岑参边塞诗风格的异同。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2006-short_answer-02",
+              "number": 2,
+              "question": "以福克纳的《喧哗与骚动》为例说明意识流小说的特点。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2006-short_answer-03",
+              "number": 3,
+              "question": "简述“林译小说”的文学影响。",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2006-short_answer-04",
+              "number": 4,
+              "question": "简述构成文学活动的四个环节。",
+              "points": 10,
+              "has_answer": false
+            }
+          ],
+          "section_score": 50
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、论述题（70分。第一题30分，必做；第二、三、四题选做二题，每题20分）",
+          "questions": [
+            {
+              "id": "847-2006-essay-01",
+              "number": 1,
+              "question": "什么是象征型文学?请用具体文学作品的例子来阐释象征型文学所具有的基本特征。",
+              "points": 30,
+              "has_answer": false
+            },
+            {
+              "id": "847-2006-essay-02",
+              "number": 2,
+              "question": "试论汉代辞赋的表现特点及发展状况。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2006-essay-03",
+              "number": 3,
+              "question": "请结合作品论述17世纪法国古典主义文学特征及其对欧洲文学的影响。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2006-essay-04",
+              "number": 4,
+              "question": "论述市场经济对中国当代文学的影响。",
+              "points": 20,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 3,
+            "mandatory_numbers": [
+              1
+            ]
+          },
+          "section_score": 70
+        }
+      ],
+      "notes": [
+        "论述题选做说明原文疑有漏字，按第一题必做、其余三选二记载。"
+      ]
+    },
+    {
+      "year": 2005,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "名词解释(30分)",
+          "questions": [
+            {
+              "id": "847-2005-definition-01",
+              "number": 1,
+              "question": "《新青年》",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2005-definition-02",
+              "number": 2,
+              "question": "私人化写作",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2005-definition-03",
+              "number": 3,
+              "question": "建安风骨",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2005-definition-04",
+              "number": 4,
+              "question": "桐城派",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2005-definition-05",
+              "number": 5,
+              "question": "阿普列尤斯",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2005-definition-06",
+              "number": 6,
+              "question": "《我是猫》",
+              "points": 5,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简答题(50分。第一、二题每题15分,第三、四题每题10分)",
+          "questions": [
+            {
+              "id": "847-2005-short_answer-01",
+              "number": 1,
+              "question": "柳宗元散文的艺术特征是什么?",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2005-short_answer-02",
+              "number": 2,
+              "question": "简要评述莎士比亚的历史剧。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2005-short_answer-03",
+              "number": 3,
+              "question": "如何理解左翼文学的发生与流变?",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2005-short_answer-04",
+              "number": 4,
+              "question": "什么是“本文”?文学作品的本文分哪些层面?",
+              "points": 10,
+              "has_answer": false
+            }
+          ],
+          "section_score": 50
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、分析题(70分。第一题30分,必做;第二、三、四题选做二题,每题20分)",
+          "questions": [
+            {
+              "id": "847-2005-essay-01",
+              "number": 1,
+              "question": "什么是文学风格？请联系具体的作家、作品，论述文学风格的时代性、民族性和地域性。",
+              "points": 30,
+              "has_answer": false
+            },
+            {
+              "id": "847-2005-essay-02",
+              "number": 2,
+              "question": "在下列五部作品中,请选择一部评论之。《废都》、《长恨歌》(长篇小说)、《文化苦旅》、《暗示》、《上海宝贝》",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2005-essay-03",
+              "number": 3,
+              "question": "试论楚辞的艺术特征及其对后世的影响。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2005-essay-04",
+              "number": 4,
+              "question": "举例说明十八世纪法国哲理小说的特点及其在欧洲文学史上的意义。",
+              "points": 20,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 3,
+            "mandatory_numbers": [
+              1
+            ]
+          },
+          "section_score": 70
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释(30分,每题5分)",
+          "questions": [
+            {
+              "id": "847-2004-definition-01",
+              "number": 1,
+              "question": "永明体",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2004-definition-02",
+              "number": 2,
+              "question": "公安派",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2004-definition-03",
+              "number": 3,
+              "question": "现代评论派",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2004-definition-04",
+              "number": 4,
+              "question": "“革命样板戏”",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2004-definition-05",
+              "number": 5,
+              "question": "后期象征主义",
+              "points": 5,
+              "has_answer": true
+            },
+            {
+              "id": "847-2004-definition-06",
+              "number": 6,
+              "question": "《源氏物语》",
+              "points": 5,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简答题(50分,第一、二题每题15分,第三、四题每题10分)",
+          "questions": [
+            {
+              "id": "847-2004-short_answer-01",
+              "number": 1,
+              "question": "谈谈对苏轼“以诗为词”的看法。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2004-short_answer-02",
+              "number": 2,
+              "question": "谈谈古希腊神话对西方文学的影响。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2004-short_answer-03",
+              "number": 3,
+              "question": "简述文学概念三义。",
+              "points": 10,
+              "has_answer": false
+            },
+            {
+              "id": "847-2004-short_answer-04",
+              "number": 4,
+              "question": "简析二十世纪七、八十年代的“朦胧诗”。",
+              "points": 10,
+              "has_answer": true
+            }
+          ],
+          "section_score": 50
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、论述题(70分,第一题30分,必做;第二、三、四题选做二题,每题20分)",
+          "questions": [
+            {
+              "id": "847-2004-essay-01",
+              "number": 1,
+              "question": "什么是文学消费及文学消费的二重性?文学消费的理论视角对理解当下文学现象具有怎样的启迪意义?",
+              "points": 30,
+              "has_answer": false
+            },
+            {
+              "id": "847-2004-essay-02",
+              "number": 2,
+              "question": "试论二十世纪三十年代的左翼小说。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2004-essay-03",
+              "number": 3,
+              "question": "举例阐述自然主义文学特点及其与现实主义文学的关系。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2004-essay-04",
+              "number": 4,
+              "question": "试论《史记》的人物形象塑造艺术。",
+              "points": 20,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 3,
+            "mandatory_numbers": [
+              1
+            ]
+          },
+          "section_score": 70
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "subject_code": "847",
+      "subject_name": "文学基础",
+      "total_score": 150,
+      "sections": [
+        {
+          "type": "definition",
+          "title": "名词解释",
+          "instruction": "一、名词解释（30分）",
+          "questions": [
+            {
+              "id": "847-2003-definition-01",
+              "number": 1,
+              "question": "比兴",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2003-definition-02",
+              "number": 2,
+              "question": "桐城派",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2003-definition-03",
+              "number": 3,
+              "question": "新写实小说",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2003-definition-04",
+              "number": 4,
+              "question": "川端康成",
+              "points": 6,
+              "has_answer": true
+            },
+            {
+              "id": "847-2003-definition-05",
+              "number": 5,
+              "question": "荷马史诗",
+              "points": 6,
+              "has_answer": true
+            }
+          ],
+          "section_score": 30
+        },
+        {
+          "type": "short_answer",
+          "title": "简答题",
+          "instruction": "二、简答题(50分。第一、二题每题15分,第三、四题每题10分)",
+          "questions": [
+            {
+              "id": "847-2003-short_answer-01",
+              "number": 1,
+              "question": "汉乐府民歌的思想内容与艺术特征是什么?",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2003-short_answer-02",
+              "number": 2,
+              "question": "试以《第二十二条军规》为例,说明“黑色幽默”的特点。",
+              "points": 15,
+              "has_answer": true
+            },
+            {
+              "id": "847-2003-short_answer-03",
+              "number": 3,
+              "question": "简述《新青年》在“五四”文学革命中的历史作用。",
+              "points": 10,
+              "has_answer": true
+            },
+            {
+              "id": "847-2003-short_answer-04",
+              "number": 4,
+              "question": "象征型文学具有哪些基本特征?",
+              "points": 10,
+              "has_answer": false
+            }
+          ],
+          "section_score": 50
+        },
+        {
+          "type": "essay",
+          "title": "论述题",
+          "instruction": "三、论述题(70分。第一题30分,必做;第二、三、四题选做二题,每题20分)",
+          "questions": [
+            {
+              "id": "847-2003-essay-01",
+              "number": 1,
+              "question": "什么是期待视野?期待视野主要呈现为哪些层次?请运用期待视野的相关理论解释文学接受活动中的某种具体现象。",
+              "points": 30,
+              "has_answer": true
+            },
+            {
+              "id": "847-2003-essay-02",
+              "number": 2,
+              "question": "试述唐宋古文运动的中心内容与发展过程。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2003-essay-03",
+              "number": 3,
+              "question": "试论京派作家的小说创作成就。",
+              "points": 20,
+              "has_answer": true
+            },
+            {
+              "id": "847-2003-essay-04",
+              "number": 4,
+              "question": "19世纪浪漫主义文学在英国、法国分别有哪些具体表现?",
+              "points": 20,
+              "has_answer": true
+            }
+          ],
+          "selection": {
+            "required_count": 3,
+            "mandatory_numbers": [
+              1
+            ]
+          },
+          "section_score": 70
+        }
+      ],
+      "notes": [
+        "名词解释5题共30分，单题分值按均分推定。"
+      ]
+    }
+  ]
+}
