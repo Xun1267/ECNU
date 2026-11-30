@@ -117,6 +117,7 @@
               courses: Array.isArray(taxonomyData?.courses)
                 ? taxonomyData.courses
                 : [],
+              courseTopics: taxonomyData?.courseTopics || {},
               mappings: normalizedMappings,
               hasData: normalizedMappings.size > 0,
               usedCourses: courseSet,
@@ -323,7 +324,10 @@
     );
 
     let crossYearHint = "";
-    if (state.year !== "all" && query) {
+    if (
+      state.year !== "all" &&
+      (query || state.course !== "all" || state.topic !== "all")
+    ) {
       const allYearsCount = bundle.questionIndex.filter((entry) =>
         matchesFilter(entry, {
           year: "all",
@@ -445,6 +449,39 @@
       </article>`;
   }
 
+  function buildTopicOptionsHtml(bundle) {
+    const courseTopics = bundle.taxonomy.courseTopics || {};
+    if (state.course !== "all" && Array.isArray(courseTopics[state.course])) {
+      return courseTopics[state.course]
+        .filter((t) => bundle.taxonomy.usedTopics.includes(t))
+        .map(
+          (t) =>
+            `<option value="${escapeHtml(t)}"${state.topic === t ? " selected" : ""}>${escapeHtml(t)}</option>`,
+        )
+        .join("");
+    }
+    const groups = bundle.taxonomy.courses
+      .filter((c) => Array.isArray(courseTopics[c.id]) && courseTopics[c.id].length)
+      .map((c) => {
+        const opts = courseTopics[c.id]
+          .filter((t) => bundle.taxonomy.usedTopics.includes(t))
+          .map(
+            (t) =>
+              `<option value="${escapeHtml(t)}"${state.topic === t ? " selected" : ""}>${escapeHtml(t)}</option>`,
+          )
+          .join("");
+        return opts ? `<optgroup label="${escapeHtml(c.title)}">${opts}</optgroup>` : "";
+      })
+      .join("");
+    if (groups) return groups;
+    return bundle.taxonomy.usedTopics
+      .map(
+        (t) =>
+          `<option value="${escapeHtml(t)}"${state.topic === t ? " selected" : ""}>${escapeHtml(t)}</option>`,
+      )
+      .join("");
+  }
+
   function renderTaxonomyFilters(bundle) {
     if (!bundle.taxonomy.hasData) return "";
     const courseOptions = bundle.taxonomy.courses
@@ -454,12 +491,7 @@
           `<option value="${escapeHtml(c.id)}"${state.course === c.id ? " selected" : ""}>${escapeHtml(c.title)}</option>`,
       )
       .join("");
-    const topicOptions = bundle.taxonomy.usedTopics
-      .map(
-        (t) =>
-          `<option value="${escapeHtml(t)}"${state.topic === t ? " selected" : ""}>${escapeHtml(t)}</option>`,
-      )
-      .join("");
+    const topicOptions = buildTopicOptionsHtml(bundle);
     return `
       <div class="paper-tax-filters">
         <label>
@@ -914,6 +946,20 @@
     container.addEventListener("change", (event) => {
       if (event.target.matches("[data-filter-course]")) {
         state.course = event.target.value;
+        const allowed = bundle.taxonomy.courseTopics?.[state.course];
+        if (
+          state.course !== "all" &&
+          Array.isArray(allowed) &&
+          state.topic !== "all" &&
+          !allowed.includes(state.topic)
+        ) {
+          state.topic = "all";
+        }
+        const topicSel = container.querySelector("[data-filter-topic]");
+        if (topicSel) {
+          topicSel.innerHTML = `<option value="all">全部知识点</option>${buildTopicOptionsHtml(bundle)}`;
+          topicSel.value = state.topic;
+        }
         refreshPapersStage(container, bundle);
       } else if (event.target.matches("[data-filter-topic]")) {
         state.topic = event.target.value;
@@ -992,31 +1038,140 @@
   }
 
   function renderCoursePastQuestions(container, courseId, bundle) {
-    const matched = bundle.questionIndex.filter((entry) =>
+    const allMatched = bundle.questionIndex.filter((entry) =>
       entry.courses.includes(courseId),
     );
-    if (!matched.length) {
+    if (!allMatched.length) {
       container.innerHTML = `
         <p class="course-papers-empty">本课程真题与知识点分类数据待补充，可在 847 真题栏目按年份、题型与关键词查阅。</p>
         <p><a class="text-link" href="#papers">前往 847 真题 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></a></p>`;
       return;
     }
 
-    const itemsHtml = matched
-      .map((entry) =>
-        renderQuestionItem(entry, bundle.answers, {
-          showYear: true,
-          showType: true,
-        }),
-      )
-      .join("");
+    const courseState = { type: "all", topic: "all", showAll: false };
+    const courseTopicOrder =
+      bundle.taxonomy.courseTopics?.[courseId] || bundle.taxonomy.usedTopics;
+    const allowedTopicSet = new Set(courseTopicOrder);
+    const topicCounts = new Map();
+    courseTopicOrder.forEach((t) => topicCounts.set(t, 0));
+    allMatched.forEach((entry) => {
+      entry.topics.forEach((t) => {
+        if (allowedTopicSet.has(t)) {
+          topicCounts.set(t, (topicCounts.get(t) || 0) + 1);
+        }
+      });
+    });
+    const availableTopics = courseTopicOrder.filter(
+      (t) => (topicCounts.get(t) || 0) > 0,
+    );
 
-    container.innerHTML = `
-      <div class="course-papers-head">
-        <p class="paper-meta">共关联 ${matched.length} 道历年真题</p>
-        <button type="button" class="batch-toggle" data-batch-answers aria-pressed="false">展开全部答案</button>
-      </div>
-      <ol class="q-list">${itemsHtml}</ol>`;
+    const draw = () => {
+      const topicScoped =
+        courseState.topic === "all"
+          ? allMatched
+          : allMatched.filter((e) => e.topics.includes(courseState.topic));
+
+      const typeCounts = { all: topicScoped.length };
+      TYPE_ORDER.forEach((t) => {
+        typeCounts[t] = 0;
+      });
+      topicScoped.forEach((e) => {
+        typeCounts[e.section.type] = (typeCounts[e.section.type] || 0) + 1;
+      });
+
+      const filtered =
+        courseState.type === "all"
+          ? topicScoped
+          : topicScoped.filter((e) => e.section.type === courseState.type);
+
+      const isUnfiltered =
+        courseState.type === "all" && courseState.topic === "all";
+      const limit = 12;
+      const truncated =
+        isUnfiltered && !courseState.showAll && filtered.length > limit;
+      const visible = truncated ? filtered.slice(0, limit) : filtered;
+
+      const typeButtons = [
+        ["all", "全部题型"],
+        ...TYPE_ORDER.filter((t) =>
+          allMatched.some((e) => e.section.type === t),
+        ).map((t) => [t, TYPE_LABELS[t]]),
+      ]
+        .map(
+          ([key, label]) =>
+            `<button type="button" data-course-qtype="${key}" aria-pressed="${courseState.type === key}">${label}<span class="type-count">${typeCounts[key] || 0}</span></button>`,
+        )
+        .join("");
+
+      const topicChips = availableTopics.length
+        ? `<div class="course-topic-bar" role="group" aria-label="按知识点筛选">
+            <button type="button" class="year-chip" data-course-topic="all" aria-pressed="${courseState.topic === "all"}">全部知识点<span class="type-count">${allMatched.length}</span></button>
+            ${availableTopics
+              .map(
+                (t) =>
+                  `<button type="button" class="year-chip" data-course-topic="${escapeHtml(t)}" aria-pressed="${courseState.topic === t}">${escapeHtml(t)}<span class="type-count">${topicCounts.get(t)}</span></button>`,
+              )
+              .join("")}
+          </div>`
+        : "";
+
+      const itemsHtml = visible
+        .map((entry) => {
+          const scopedTopics = entry.topics.filter((t) =>
+            allowedTopicSet.has(t),
+          );
+          return renderQuestionItem(
+            {
+              ...entry,
+              topics: scopedTopics.length ? scopedTopics : entry.topics,
+            },
+            bundle.answers,
+            {
+              showYear: true,
+              showType: true,
+            },
+          );
+        })
+        .join("");
+
+      const summaryText =
+        filtered.length === allMatched.length
+          ? `共关联 ${allMatched.length} 道历年真题${truncated ? `（当前展示最近 ${visible.length} 题）` : ""}`
+          : `筛选显示 ${filtered.length} / ${allMatched.length} 题`;
+
+      const footHtml = `
+        <div class="course-papers-foot">
+          ${
+            isUnfiltered && filtered.length > limit
+              ? `<button type="button" class="batch-toggle" data-course-show-all>${
+                  truncated
+                    ? `查看全部 ${filtered.length} 题`
+                    : `收起至最近 ${limit} 题`
+                }</button>`
+              : ""
+          }
+          <a class="text-link" href="#papers">前往 847 真题检索 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></a>
+        </div>`;
+
+      container.innerHTML = `
+        <div class="course-papers-controls">
+          ${topicChips}
+          <div class="segmented paper-type-tabs" role="group" aria-label="按题型筛选">${typeButtons}</div>
+        </div>
+        <div class="course-papers-head">
+          <p class="paper-meta">${summaryText}</p>
+          <button type="button" class="batch-toggle" data-batch-answers aria-pressed="false">展开全部答案</button>
+        </div>
+        ${
+          visible.length
+            ? `<ol class="q-list">${itemsHtml}</ol>`
+            : `<p class="course-papers-empty">当前筛选条件下暂无真题。</p>`
+        }
+        ${footHtml}`;
+      updateBatchButton(container);
+    };
+
+    draw();
 
     if (container.dataset.courseBound !== "true") {
       container.dataset.courseBound = "true";
@@ -1035,6 +1190,23 @@
           const allOpen = items.every((el) => el.classList.contains("is-open"));
           items.forEach((item) => setQuestionOpen(item, !allOpen));
           updateBatchButton(container);
+          return;
+        }
+        const topicBtn = event.target.closest("[data-course-topic]");
+        if (topicBtn) {
+          courseState.topic = topicBtn.dataset.courseTopic;
+          draw();
+          return;
+        }
+        const typeBtn = event.target.closest("[data-course-qtype]");
+        if (typeBtn) {
+          courseState.type = typeBtn.dataset.courseQtype;
+          draw();
+          return;
+        }
+        if (event.target.closest("[data-course-show-all]")) {
+          courseState.showAll = !courseState.showAll;
+          draw();
         }
       });
     }

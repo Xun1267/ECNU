@@ -20,7 +20,7 @@ python3 -m http.server 8130 --bind 127.0.0.1
 - `literature.js` 保存八门文学课程、研读单元、参考教材、发展脉络与作品阅读。
 - `reference.js` 保存 333、204、101 的内容与网课，以及附来源的历年考情。
 - `papers.js` 负责独立导航栏目「847真题」（`#papers`）的试卷浏览、关键词检索、答案原地展开、题型分值统计及课程真题联动。
-- `data/847_questions_2003_2026.json`、`data/847_answers_2003_2026.json` 保存 2003—2026 年 847 真题与参考答案，`data/847_taxonomy.json` 预留文学课程与知识点分类映射（按题号 `id` 配置 `courses` 与 `topics` 数组）。
+- `data/847_questions_2003_2026.json`、`data/847_answers_2003_2026.json` 保存 2003—2026 年 847 真题与参考答案，`data/847_taxonomy.json` 保存 337 道真题对应的文学课程与知识点分类映射。
 - `app.js` 负责页面路由、章节目录、引文和阅读主题。日间与夜读偏好保存在浏览器。
 - `style.css` 管理排版、双主题、响应式布局与减少动态效果设置。
 

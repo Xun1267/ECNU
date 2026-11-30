@@ -1,14 +1,2895 @@
 {
   "schema_version": 1,
   "courses": [
-    { "id": "ancient", "title": "中国古代文学史" },
-    { "id": "modern", "title": "中国现代文学史" },
-    { "id": "contemporary", "title": "中国当代文学史" },
-    { "id": "world", "title": "外国文学史" },
-    { "id": "theory", "title": "文学理论基础" },
-    { "id": "classical-criticism", "title": "中国古代文论" },
-    { "id": "western-criticism", "title": "西方文论史" },
-    { "id": "modern-criticism", "title": "当代西方文艺理论" }
+    {
+      "id": "ancient",
+      "title": "中国古代文学史"
+    },
+    {
+      "id": "modern",
+      "title": "中国现代文学史"
+    },
+    {
+      "id": "contemporary",
+      "title": "中国当代文学史"
+    },
+    {
+      "id": "world",
+      "title": "外国文学史"
+    },
+    {
+      "id": "theory",
+      "title": "文学理论基础"
+    },
+    {
+      "id": "classical-criticism",
+      "title": "中国古代文论"
+    },
+    {
+      "id": "western-criticism",
+      "title": "西方文论史"
+    },
+    {
+      "id": "modern-criticism",
+      "title": "当代西方文艺理论"
+    }
   ],
-  "mappings": {}
+  "courseTopics": {
+    "ancient": [
+      "先秦文学",
+      "秦汉文学",
+      "魏晋南北朝文学",
+      "隋唐五代文学",
+      "宋代文学",
+      "辽金元文学",
+      "明代文学",
+      "清与近代文学",
+      "文体与总集"
+    ],
+    "modern": [
+      "文学革命与五四思潮",
+      "第一个十年（1917—1927）",
+      "第二个十年（1928—1937）",
+      "第三个十年（1937—1949）",
+      "作家专论与文体流变"
+    ],
+    "contemporary": [
+      "十七年与1949—1976",
+      "新时期文学思潮",
+      "当代诗歌与朦胧诗",
+      "九十年代与当代小说"
+    ],
+    "world": [
+      "古希腊罗马与中世纪",
+      "文艺复兴与17—18世纪",
+      "19世纪浪漫与现实主义",
+      "20世纪现代与后现代",
+      "亚非文学"
+    ],
+    "theory": [
+      "文学活动与本质",
+      "文学创造与作品构成",
+      "体裁与雅俗经典",
+      "文学接受、消费与批评"
+    ],
+    "classical-criticism": [
+      "先秦两汉诗学",
+      "魏晋南北朝文论",
+      "唐宋诗文与词论",
+      "明清诗话与词学"
+    ],
+    "western-criticism": [
+      "古希腊模仿与悲剧",
+      "启蒙与德国古典美学",
+      "浪漫与现实主义文论"
+    ],
+    "modern-criticism": [
+      "形式主义与新批评",
+      "叙事学与结构主义",
+      "阐释学与接受美学",
+      "精神分析与文化后现代"
+    ]
+  },
+  "mappings": {
+    "847-2026-definition-01": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第一个十年（1917—1927）"
+      ]
+    },
+    "847-2026-definition-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2026-definition-03": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "魏晋南北朝文学"
+      ]
+    },
+    "847-2026-definition-04": {
+      "courses": [
+        "theory",
+        "modern-criticism"
+      ],
+      "topics": [
+        "文学创造与作品构成",
+        "叙事学与结构主义"
+      ]
+    },
+    "847-2026-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "隋唐五代文学"
+      ]
+    },
+    "847-2026-short_answer-02": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学活动与本质"
+      ]
+    },
+    "847-2026-short_answer-03": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "新时期文学思潮"
+      ]
+    },
+    "847-2026-short_answer-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "古希腊罗马与中世纪"
+      ]
+    },
+    "847-2026-essay-01": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "宋代文学",
+        "唐宋诗文与词论"
+      ]
+    },
+    "847-2026-essay-02": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "作家专论与文体流变"
+      ]
+    },
+    "847-2025-definition-01": {
+      "courses": [
+        "classical-criticism",
+        "theory"
+      ],
+      "topics": [
+        "唐宋诗文与词论",
+        "文学创造与作品构成"
+      ]
+    },
+    "847-2025-definition-02": {
+      "courses": [
+        "modern",
+        "contemporary"
+      ],
+      "topics": [
+        "第三个十年（1937—1949）",
+        "十七年与1949—1976"
+      ]
+    },
+    "847-2025-definition-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2025-definition-04": {
+      "courses": [
+        "classical-criticism"
+      ],
+      "topics": [
+        "先秦两汉诗学"
+      ]
+    },
+    "847-2025-short_answer-01": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "阐释学与接受美学"
+      ]
+    },
+    "847-2025-short_answer-02": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第三个十年（1937—1949）"
+      ]
+    },
+    "847-2025-short_answer-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2025-short_answer-04": {
+      "courses": [
+        "classical-criticism"
+      ],
+      "topics": [
+        "先秦两汉诗学"
+      ]
+    },
+    "847-2025-essay-01": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第三个十年（1937—1949）"
+      ]
+    },
+    "847-2025-essay-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "秦汉文学"
+      ]
+    },
+    "847-2024-definition-01": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第一个十年（1917—1927）"
+      ]
+    },
+    "847-2024-definition-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "古希腊罗马与中世纪"
+      ]
+    },
+    "847-2024-definition-03": {
+      "courses": [
+        "western-criticism",
+        "theory"
+      ],
+      "topics": [
+        "启蒙与德国古典美学",
+        "文学活动与本质"
+      ]
+    },
+    "847-2024-definition-04": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "宋代文学"
+      ]
+    },
+    "847-2024-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "明代文学"
+      ]
+    },
+    "847-2024-short_answer-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "古希腊罗马与中世纪"
+      ]
+    },
+    "847-2024-short_answer-03": {
+      "courses": [
+        "western-criticism"
+      ],
+      "topics": [
+        "浪漫与现实主义文论"
+      ]
+    },
+    "847-2024-short_answer-04": {
+      "courses": [
+        "modern",
+        "contemporary"
+      ],
+      "topics": [
+        "作家专论与文体流变",
+        "新时期文学思潮"
+      ]
+    },
+    "847-2024-essay-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "隋唐五代文学"
+      ]
+    },
+    "847-2024-essay-02": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "作家专论与文体流变"
+      ]
+    },
+    "847-2023-definition-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "魏晋南北朝文学"
+      ]
+    },
+    "847-2023-definition-02": {
+      "courses": [
+        "classical-criticism"
+      ],
+      "topics": [
+        "魏晋南北朝文论"
+      ]
+    },
+    "847-2023-definition-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第三个十年（1937—1949）"
+      ]
+    },
+    "847-2023-definition-04": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "叙事学与结构主义"
+      ]
+    },
+    "847-2023-definition-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2023-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "先秦文学"
+      ]
+    },
+    "847-2023-short_answer-02": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学接受、消费与批评"
+      ]
+    },
+    "847-2023-short_answer-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第二个十年（1928—1937）"
+      ]
+    },
+    "847-2023-short_answer-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "古希腊罗马与中世纪"
+      ]
+    },
+    "847-2023-essay-01": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "清与近代文学",
+        "明清诗话与词学"
+      ]
+    },
+    "847-2023-essay-02": {
+      "courses": [
+        "modern",
+        "contemporary"
+      ],
+      "topics": [
+        "第三个十年（1937—1949）",
+        "九十年代与当代小说"
+      ]
+    },
+    "847-2022-definition-01": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "形式主义与新批评"
+      ]
+    },
+    "847-2022-definition-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2022-definition-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第一个十年（1917—1927）"
+      ]
+    },
+    "847-2022-definition-04": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "魏晋南北朝文学"
+      ]
+    },
+    "847-2022-short_answer-01": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2022-short_answer-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2022-short_answer-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第二个十年（1928—1937）"
+      ]
+    },
+    "847-2022-short_answer-04": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "当代诗歌与朦胧诗"
+      ]
+    },
+    "847-2022-essay-01": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学接受、消费与批评"
+      ]
+    },
+    "847-2022-essay-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "宋代文学"
+      ]
+    },
+    "847-2021-definition-01": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "宋代文学",
+        "唐宋诗文与词论"
+      ]
+    },
+    "847-2021-definition-02": {
+      "courses": [
+        "contemporary",
+        "theory"
+      ],
+      "topics": [
+        "十七年与1949—1976",
+        "文学活动与本质"
+      ]
+    },
+    "847-2021-definition-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2021-definition-04": {
+      "courses": [
+        "world",
+        "theory"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义",
+        "文学创造与作品构成"
+      ]
+    },
+    "847-2021-definition-05": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "形式主义与新批评"
+      ]
+    },
+    "847-2021-short_answer-01": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第三个十年（1937—1949）"
+      ]
+    },
+    "847-2021-short_answer-02": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "九十年代与当代小说"
+      ]
+    },
+    "847-2021-short_answer-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2021-short_answer-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "古希腊罗马与中世纪"
+      ]
+    },
+    "847-2021-essay-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "清与近代文学"
+      ]
+    },
+    "847-2021-essay-02": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "阐释学与接受美学"
+      ]
+    },
+    "847-2020-definition-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "隋唐五代文学"
+      ]
+    },
+    "847-2020-definition-02": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第一个十年（1917—1927）"
+      ]
+    },
+    "847-2020-definition-03": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "精神分析与文化后现代"
+      ]
+    },
+    "847-2020-definition-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2020-definition-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2020-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "魏晋南北朝文学"
+      ]
+    },
+    "847-2020-short_answer-02": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "作家专论与文体流变"
+      ]
+    },
+    "847-2020-short_answer-03": {
+      "courses": [
+        "classical-criticism",
+        "theory"
+      ],
+      "topics": [
+        "唐宋诗文与词论",
+        "文学创造与作品构成"
+      ]
+    },
+    "847-2020-short_answer-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "古希腊罗马与中世纪"
+      ]
+    },
+    "847-2020-essay-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "明代文学"
+      ]
+    },
+    "847-2020-essay-02": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "作家专论与文体流变"
+      ]
+    },
+    "847-2020-essay-03": {
+      "courses": [
+        "western-criticism",
+        "world"
+      ],
+      "topics": [
+        "古希腊模仿与悲剧",
+        "古希腊罗马与中世纪"
+      ]
+    },
+    "847-2020-essay-04": {
+      "courses": [
+        "world",
+        "western-criticism"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义",
+        "浪漫与现实主义文论"
+      ]
+    },
+    "847-2019-fill_blank-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "秦汉文学"
+      ]
+    },
+    "847-2019-fill_blank-02": {
+      "courses": [
+        "world",
+        "modern-criticism"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义",
+        "阐释学与接受美学"
+      ]
+    },
+    "847-2019-fill_blank-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第一个十年（1917—1927）"
+      ]
+    },
+    "847-2019-fill_blank-04": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "十七年与1949—1976"
+      ]
+    },
+    "847-2019-fill_blank-05": {
+      "courses": [
+        "classical-criticism"
+      ],
+      "topics": [
+        "魏晋南北朝文论"
+      ]
+    },
+    "847-2019-definition-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "魏晋南北朝文学"
+      ]
+    },
+    "847-2019-definition-02": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "明代文学",
+        "明清诗话与词学"
+      ]
+    },
+    "847-2019-definition-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第三个十年（1937—1949）"
+      ]
+    },
+    "847-2019-definition-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2019-definition-05": {
+      "courses": [
+        "western-criticism"
+      ],
+      "topics": [
+        "启蒙与德国古典美学"
+      ]
+    },
+    "847-2019-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "辽金元文学"
+      ]
+    },
+    "847-2019-short_answer-02": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "形式主义与新批评"
+      ]
+    },
+    "847-2019-short_answer-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第二个十年（1928—1937）"
+      ]
+    },
+    "847-2019-short_answer-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2019-essay-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "宋代文学"
+      ]
+    },
+    "847-2019-essay-02": {
+      "courses": [
+        "world",
+        "modern-criticism"
+      ],
+      "topics": [
+        "20世纪现代与后现代",
+        "叙事学与结构主义"
+      ]
+    },
+    "847-2019-essay-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第三个十年（1937—1949）"
+      ]
+    },
+    "847-2019-essay-04": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "叙事学与结构主义"
+      ]
+    },
+    "847-2018-fill_blank-01": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "宋代文学",
+        "唐宋诗文与词论"
+      ]
+    },
+    "847-2018-fill_blank-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "辽金元文学"
+      ]
+    },
+    "847-2018-fill_blank-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第一个十年（1917—1927）"
+      ]
+    },
+    "847-2018-fill_blank-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2018-fill_blank-05": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "叙事学与结构主义"
+      ]
+    },
+    "847-2018-definition-01": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "明代文学",
+        "明清诗话与词学"
+      ]
+    },
+    "847-2018-definition-02": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "当代诗歌与朦胧诗"
+      ]
+    },
+    "847-2018-definition-03": {
+      "courses": [
+        "western-criticism"
+      ],
+      "topics": [
+        "启蒙与德国古典美学"
+      ]
+    },
+    "847-2018-definition-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2018-definition-05": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "形式主义与新批评"
+      ]
+    },
+    "847-2018-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "明代文学"
+      ]
+    },
+    "847-2018-short_answer-02": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "九十年代与当代小说"
+      ]
+    },
+    "847-2018-short_answer-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2018-short_answer-04": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "阐释学与接受美学"
+      ]
+    },
+    "847-2018-essay-01": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "宋代文学",
+        "唐宋诗文与词论"
+      ]
+    },
+    "847-2018-essay-02": {
+      "courses": [
+        "ancient",
+        "modern"
+      ],
+      "topics": [
+        "清与近代文学",
+        "文学革命与五四思潮"
+      ]
+    },
+    "847-2018-essay-03": {
+      "courses": [
+        "world",
+        "theory"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪",
+        "体裁与雅俗经典"
+      ]
+    },
+    "847-2018-essay-04": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "形式主义与新批评"
+      ]
+    },
+    "847-2017-fill_blank-01": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "形式主义与新批评"
+      ]
+    },
+    "847-2017-fill_blank-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "宋代文学"
+      ]
+    },
+    "847-2017-fill_blank-03": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "辽金元文学"
+      ]
+    },
+    "847-2017-fill_blank-04": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "九十年代与当代小说"
+      ]
+    },
+    "847-2017-fill_blank-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2017-definition-01": {
+      "courses": [
+        "classical-criticism"
+      ],
+      "topics": [
+        "明清诗话与词学"
+      ]
+    },
+    "847-2017-definition-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "隋唐五代文学"
+      ]
+    },
+    "847-2017-definition-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2017-definition-04": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "新时期文学思潮"
+      ]
+    },
+    "847-2017-definition-05": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "宋代文学"
+      ]
+    },
+    "847-2017-short_answer-01": {
+      "courses": [
+        "modern-criticism",
+        "theory"
+      ],
+      "topics": [
+        "形式主义与新批评",
+        "文学接受、消费与批评"
+      ]
+    },
+    "847-2017-short_answer-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "清与近代文学"
+      ]
+    },
+    "847-2017-short_answer-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第二个十年（1928—1937）"
+      ]
+    },
+    "847-2017-short_answer-04": {
+      "courses": [
+        "western-criticism",
+        "world"
+      ],
+      "topics": [
+        "浪漫与现实主义文论",
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2017-essay-01": {
+      "courses": [
+        "classical-criticism",
+        "western-criticism"
+      ],
+      "topics": [
+        "先秦两汉诗学",
+        "古希腊模仿与悲剧"
+      ]
+    },
+    "847-2017-essay-02": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "宋代文学",
+        "唐宋诗文与词论"
+      ]
+    },
+    "847-2017-essay-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "文学革命与五四思潮"
+      ]
+    },
+    "847-2017-essay-04": {
+      "courses": [
+        "modern-criticism",
+        "world"
+      ],
+      "topics": [
+        "精神分析与文化后现代",
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2016-fill_blank-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "明代文学"
+      ]
+    },
+    "847-2016-fill_blank-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "清与近代文学"
+      ]
+    },
+    "847-2016-fill_blank-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "文学革命与五四思潮"
+      ]
+    },
+    "847-2016-fill_blank-04": {
+      "courses": [
+        "modern-criticism",
+        "world"
+      ],
+      "topics": [
+        "叙事学与结构主义",
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2016-fill_blank-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "亚非文学"
+      ]
+    },
+    "847-2016-definition-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "魏晋南北朝文学"
+      ]
+    },
+    "847-2016-definition-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "隋唐五代文学"
+      ]
+    },
+    "847-2016-definition-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第一个十年（1917—1927）"
+      ]
+    },
+    "847-2016-definition-04": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "形式主义与新批评"
+      ]
+    },
+    "847-2016-definition-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "亚非文学"
+      ]
+    },
+    "847-2016-short_answer-01": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "明代文学",
+        "明清诗话与词学"
+      ]
+    },
+    "847-2016-short_answer-02": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "九十年代与当代小说"
+      ]
+    },
+    "847-2016-short_answer-03": {
+      "courses": [
+        "western-criticism"
+      ],
+      "topics": [
+        "古希腊模仿与悲剧"
+      ]
+    },
+    "847-2016-short_answer-04": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "精神分析与文化后现代"
+      ]
+    },
+    "847-2016-essay-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "先秦文学"
+      ]
+    },
+    "847-2016-essay-02": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "作家专论与文体流变"
+      ]
+    },
+    "847-2016-essay-03": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "体裁与雅俗经典"
+      ]
+    },
+    "847-2016-essay-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2015-fill_blank-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "辽金元文学"
+      ]
+    },
+    "847-2015-fill_blank-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "宋代文学"
+      ]
+    },
+    "847-2015-fill_blank-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第二个十年（1928—1937）"
+      ]
+    },
+    "847-2015-fill_blank-04": {
+      "courses": [
+        "western-criticism"
+      ],
+      "topics": [
+        "启蒙与德国古典美学"
+      ]
+    },
+    "847-2015-fill_blank-05": {
+      "courses": [
+        "contemporary",
+        "theory"
+      ],
+      "topics": [
+        "十七年与1949—1976",
+        "文学活动与本质"
+      ]
+    },
+    "847-2015-definition-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "宋代文学"
+      ]
+    },
+    "847-2015-definition-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "明代文学"
+      ]
+    },
+    "847-2015-definition-03": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "新时期文学思潮"
+      ]
+    },
+    "847-2015-definition-04": {
+      "courses": [
+        "western-criticism",
+        "world"
+      ],
+      "topics": [
+        "浪漫与现实主义文论",
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2015-definition-05": {
+      "courses": [
+        "western-criticism"
+      ],
+      "topics": [
+        "古希腊模仿与悲剧"
+      ]
+    },
+    "847-2015-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "清与近代文学"
+      ]
+    },
+    "847-2015-short_answer-02": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第三个十年（1937—1949）"
+      ]
+    },
+    "847-2015-short_answer-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2015-short_answer-04": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "体裁与雅俗经典"
+      ]
+    },
+    "847-2015-essay-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "隋唐五代文学"
+      ]
+    },
+    "847-2015-essay-02": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "新时期文学思潮"
+      ]
+    },
+    "847-2015-essay-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2015-essay-04": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学活动与本质"
+      ]
+    },
+    "847-2014-definition-01": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2014-definition-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2014-definition-03": {
+      "courses": [
+        "classical-criticism",
+        "theory"
+      ],
+      "topics": [
+        "唐宋诗文与词论",
+        "文学创造与作品构成"
+      ]
+    },
+    "847-2014-definition-04": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "清与近代文学"
+      ]
+    },
+    "847-2014-definition-05": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "明代文学"
+      ]
+    },
+    "847-2014-definition-06": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "阐释学与接受美学"
+      ]
+    },
+    "847-2014-short_answer-01": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第二个十年（1928—1937）"
+      ]
+    },
+    "847-2014-short_answer-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "文体与总集"
+      ]
+    },
+    "847-2014-short_answer-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2014-short_answer-04": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学接受、消费与批评"
+      ]
+    },
+    "847-2014-essay-01": {
+      "courses": [
+        "modern",
+        "contemporary"
+      ],
+      "topics": [
+        "第三个十年（1937—1949）",
+        "九十年代与当代小说"
+      ]
+    },
+    "847-2014-essay-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2014-essay-03": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "文体与总集"
+      ]
+    },
+    "847-2014-essay-04": {
+      "courses": [
+        "theory",
+        "western-criticism"
+      ],
+      "topics": [
+        "文学活动与本质",
+        "浪漫与现实主义文论"
+      ]
+    },
+    "847-2014-essay-05": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "作家专论与文体流变"
+      ]
+    },
+    "847-2014-essay-06": {
+      "courses": [
+        "classical-criticism",
+        "ancient"
+      ],
+      "topics": [
+        "明清诗话与词学",
+        "清与近代文学"
+      ]
+    },
+    "847-2013-definition-01": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "亚非文学"
+      ]
+    },
+    "847-2013-definition-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2013-definition-03": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "清与近代文学"
+      ]
+    },
+    "847-2013-definition-04": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "叙事学与结构主义"
+      ]
+    },
+    "847-2013-definition-05": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "宋代文学"
+      ]
+    },
+    "847-2013-definition-06": {
+      "courses": [
+        "classical-criticism"
+      ],
+      "topics": [
+        "明清诗话与词学"
+      ]
+    },
+    "847-2013-short_answer-01": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "古希腊罗马与中世纪"
+      ]
+    },
+    "847-2013-short_answer-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2013-short_answer-03": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "秦汉文学"
+      ]
+    },
+    "847-2013-short_answer-04": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学活动与本质"
+      ]
+    },
+    "847-2013-short_answer-05": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第三个十年（1937—1949）"
+      ]
+    },
+    "847-2013-short_answer-06": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "作家专论与文体流变"
+      ]
+    },
+    "847-2013-essay-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "魏晋南北朝文学"
+      ]
+    },
+    "847-2013-essay-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2013-essay-03": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "体裁与雅俗经典"
+      ]
+    },
+    "847-2013-essay-04": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学接受、消费与批评"
+      ]
+    },
+    "847-2013-essay-05": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "作家专论与文体流变"
+      ]
+    },
+    "847-2012-definition-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "宋代文学"
+      ]
+    },
+    "847-2012-definition-02": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "明代文学",
+        "明清诗话与词学"
+      ]
+    },
+    "847-2012-definition-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "文学革命与五四思潮"
+      ]
+    },
+    "847-2012-definition-04": {
+      "courses": [
+        "ancient",
+        "modern"
+      ],
+      "topics": [
+        "清与近代文学",
+        "文学革命与五四思潮"
+      ]
+    },
+    "847-2012-definition-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "亚非文学"
+      ]
+    },
+    "847-2012-definition-06": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2012-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "先秦文学"
+      ]
+    },
+    "847-2012-short_answer-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2012-short_answer-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "作家专论与文体流变"
+      ]
+    },
+    "847-2012-short_answer-04": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学接受、消费与批评"
+      ]
+    },
+    "847-2012-essay-01": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学接受、消费与批评"
+      ]
+    },
+    "847-2012-essay-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "文体与总集"
+      ]
+    },
+    "847-2012-essay-03": {
+      "courses": [
+        "modern",
+        "contemporary"
+      ],
+      "topics": [
+        "第二个十年（1928—1937）",
+        "九十年代与当代小说"
+      ]
+    },
+    "847-2012-essay-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2011-definition-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "文体与总集"
+      ]
+    },
+    "847-2011-definition-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "清与近代文学"
+      ]
+    },
+    "847-2011-definition-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第一个十年（1917—1927）"
+      ]
+    },
+    "847-2011-definition-04": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第三个十年（1937—1949）"
+      ]
+    },
+    "847-2011-definition-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2011-definition-06": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "亚非文学"
+      ]
+    },
+    "847-2011-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "先秦文学"
+      ]
+    },
+    "847-2011-short_answer-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2011-short_answer-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "作家专论与文体流变"
+      ]
+    },
+    "847-2011-short_answer-04": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学接受、消费与批评"
+      ]
+    },
+    "847-2011-essay-01": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学创造与作品构成"
+      ]
+    },
+    "847-2011-essay-02": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "宋代文学",
+        "唐宋诗文与词论"
+      ]
+    },
+    "847-2011-essay-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2011-essay-04": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "作家专论与文体流变"
+      ]
+    },
+    "847-2010-definition-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "秦汉文学"
+      ]
+    },
+    "847-2010-definition-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "文体与总集"
+      ]
+    },
+    "847-2010-definition-03": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "十七年与1949—1976"
+      ]
+    },
+    "847-2010-definition-04": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第三个十年（1937—1949）"
+      ]
+    },
+    "847-2010-definition-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "古希腊罗马与中世纪"
+      ]
+    },
+    "847-2010-definition-06": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "亚非文学"
+      ]
+    },
+    "847-2010-short_answer-01": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "清与近代文学",
+        "明清诗话与词学"
+      ]
+    },
+    "847-2010-short_answer-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2010-short_answer-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "作家专论与文体流变"
+      ]
+    },
+    "847-2010-short_answer-04": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "体裁与雅俗经典"
+      ]
+    },
+    "847-2010-essay-01": {
+      "courses": [
+        "world",
+        "theory"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义",
+        "文学创造与作品构成"
+      ]
+    },
+    "847-2010-essay-02": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "宋代文学",
+        "唐宋诗文与词论"
+      ]
+    },
+    "847-2010-essay-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2010-essay-04": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "新时期文学思潮"
+      ]
+    },
+    "847-2009-definition-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "秦汉文学"
+      ]
+    },
+    "847-2009-definition-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "隋唐五代文学"
+      ]
+    },
+    "847-2009-definition-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第一个十年（1917—1927）"
+      ]
+    },
+    "847-2009-definition-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2009-definition-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2009-definition-06": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2009-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "明代文学"
+      ]
+    },
+    "847-2009-short_answer-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "亚非文学"
+      ]
+    },
+    "847-2009-short_answer-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第一个十年（1917—1927）"
+      ]
+    },
+    "847-2009-short_answer-04": {
+      "courses": [
+        "classical-criticism",
+        "theory"
+      ],
+      "topics": [
+        "唐宋诗文与词论",
+        "文学创造与作品构成"
+      ]
+    },
+    "847-2009-essay-01": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学活动与本质"
+      ]
+    },
+    "847-2009-essay-02": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "魏晋南北朝文学",
+        "魏晋南北朝文论"
+      ]
+    },
+    "847-2009-essay-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2009-essay-04": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "文学革命与五四思潮"
+      ]
+    },
+    "847-2008-definition-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "先秦文学"
+      ]
+    },
+    "847-2008-definition-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "明代文学"
+      ]
+    },
+    "847-2008-definition-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第一个十年（1917—1927）"
+      ]
+    },
+    "847-2008-definition-04": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "新时期文学思潮"
+      ]
+    },
+    "847-2008-definition-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "亚非文学"
+      ]
+    },
+    "847-2008-definition-06": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2008-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "秦汉文学"
+      ]
+    },
+    "847-2008-short_answer-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2008-short_answer-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第一个十年（1917—1927）"
+      ]
+    },
+    "847-2008-short_answer-04": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "体裁与雅俗经典"
+      ]
+    },
+    "847-2008-essay-01": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学活动与本质"
+      ]
+    },
+    "847-2008-essay-02": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "宋代文学",
+        "唐宋诗文与词论"
+      ]
+    },
+    "847-2008-essay-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2008-essay-04": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "新时期文学思潮"
+      ]
+    },
+    "847-2007-definition-01": {
+      "courses": [
+        "classical-criticism",
+        "ancient"
+      ],
+      "topics": [
+        "先秦两汉诗学",
+        "先秦文学"
+      ]
+    },
+    "847-2007-definition-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "明代文学"
+      ]
+    },
+    "847-2007-definition-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第二个十年（1928—1937）"
+      ]
+    },
+    "847-2007-definition-04": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "新时期文学思潮"
+      ]
+    },
+    "847-2007-definition-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "亚非文学"
+      ]
+    },
+    "847-2007-definition-06": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2007-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "魏晋南北朝文学"
+      ]
+    },
+    "847-2007-short_answer-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2007-short_answer-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第一个十年（1917—1927）"
+      ]
+    },
+    "847-2007-short_answer-04": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "形式主义与新批评"
+      ]
+    },
+    "847-2007-essay-01": {
+      "courses": [
+        "theory",
+        "western-criticism"
+      ],
+      "topics": [
+        "文学活动与本质",
+        "古希腊模仿与悲剧"
+      ]
+    },
+    "847-2007-essay-02": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "宋代文学",
+        "唐宋诗文与词论"
+      ]
+    },
+    "847-2007-essay-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2007-essay-04": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "九十年代与当代小说"
+      ]
+    },
+    "847-2006-definition-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "隋唐五代文学"
+      ]
+    },
+    "847-2006-definition-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "明代文学"
+      ]
+    },
+    "847-2006-definition-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第三个十年（1937—1949）"
+      ]
+    },
+    "847-2006-definition-04": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "新时期文学思潮"
+      ]
+    },
+    "847-2006-definition-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "亚非文学"
+      ]
+    },
+    "847-2006-definition-06": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2006-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "隋唐五代文学"
+      ]
+    },
+    "847-2006-short_answer-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2006-short_answer-03": {
+      "courses": [
+        "ancient",
+        "modern"
+      ],
+      "topics": [
+        "清与近代文学",
+        "文学革命与五四思潮"
+      ]
+    },
+    "847-2006-short_answer-04": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学活动与本质"
+      ]
+    },
+    "847-2006-essay-01": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学创造与作品构成"
+      ]
+    },
+    "847-2006-essay-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "秦汉文学"
+      ]
+    },
+    "847-2006-essay-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2006-essay-04": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "九十年代与当代小说"
+      ]
+    },
+    "847-2005-definition-01": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "文学革命与五四思潮"
+      ]
+    },
+    "847-2005-definition-02": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "九十年代与当代小说"
+      ]
+    },
+    "847-2005-definition-03": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "魏晋南北朝文学"
+      ]
+    },
+    "847-2005-definition-04": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "清与近代文学"
+      ]
+    },
+    "847-2005-definition-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "古希腊罗马与中世纪"
+      ]
+    },
+    "847-2005-definition-06": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "亚非文学"
+      ]
+    },
+    "847-2005-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "隋唐五代文学"
+      ]
+    },
+    "847-2005-short_answer-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2005-short_answer-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第二个十年（1928—1937）"
+      ]
+    },
+    "847-2005-short_answer-04": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学创造与作品构成"
+      ]
+    },
+    "847-2005-essay-01": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学创造与作品构成"
+      ]
+    },
+    "847-2005-essay-02": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "九十年代与当代小说"
+      ]
+    },
+    "847-2005-essay-03": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "先秦文学"
+      ]
+    },
+    "847-2005-essay-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "文艺复兴与17—18世纪"
+      ]
+    },
+    "847-2004-definition-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "魏晋南北朝文学"
+      ]
+    },
+    "847-2004-definition-02": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "明代文学",
+        "明清诗话与词学"
+      ]
+    },
+    "847-2004-definition-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第一个十年（1917—1927）"
+      ]
+    },
+    "847-2004-definition-04": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "十七年与1949—1976"
+      ]
+    },
+    "847-2004-definition-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2004-definition-06": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "亚非文学"
+      ]
+    },
+    "847-2004-short_answer-01": {
+      "courses": [
+        "ancient",
+        "classical-criticism"
+      ],
+      "topics": [
+        "宋代文学",
+        "唐宋诗文与词论"
+      ]
+    },
+    "847-2004-short_answer-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "古希腊罗马与中世纪"
+      ]
+    },
+    "847-2004-short_answer-03": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学活动与本质"
+      ]
+    },
+    "847-2004-short_answer-04": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "当代诗歌与朦胧诗"
+      ]
+    },
+    "847-2004-essay-01": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学接受、消费与批评"
+      ]
+    },
+    "847-2004-essay-02": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第二个十年（1928—1937）"
+      ]
+    },
+    "847-2004-essay-03": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    },
+    "847-2004-essay-04": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "秦汉文学"
+      ]
+    },
+    "847-2003-definition-01": {
+      "courses": [
+        "classical-criticism",
+        "ancient"
+      ],
+      "topics": [
+        "先秦两汉诗学",
+        "先秦文学"
+      ]
+    },
+    "847-2003-definition-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "清与近代文学"
+      ]
+    },
+    "847-2003-definition-03": {
+      "courses": [
+        "contemporary"
+      ],
+      "topics": [
+        "新时期文学思潮"
+      ]
+    },
+    "847-2003-definition-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "亚非文学"
+      ]
+    },
+    "847-2003-definition-05": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "古希腊罗马与中世纪"
+      ]
+    },
+    "847-2003-short_answer-01": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "秦汉文学"
+      ]
+    },
+    "847-2003-short_answer-02": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "20世纪现代与后现代"
+      ]
+    },
+    "847-2003-short_answer-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "文学革命与五四思潮"
+      ]
+    },
+    "847-2003-short_answer-04": {
+      "courses": [
+        "theory"
+      ],
+      "topics": [
+        "文学创造与作品构成"
+      ]
+    },
+    "847-2003-essay-01": {
+      "courses": [
+        "modern-criticism"
+      ],
+      "topics": [
+        "阐释学与接受美学"
+      ]
+    },
+    "847-2003-essay-02": {
+      "courses": [
+        "ancient"
+      ],
+      "topics": [
+        "文体与总集"
+      ]
+    },
+    "847-2003-essay-03": {
+      "courses": [
+        "modern"
+      ],
+      "topics": [
+        "第二个十年（1928—1937）"
+      ]
+    },
+    "847-2003-essay-04": {
+      "courses": [
+        "world"
+      ],
+      "topics": [
+        "19世纪浪漫与现实主义"
+      ]
+    }
+  }
 }
