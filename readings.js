@@ -5,6 +5,13 @@
   const GUTEN_CACHE_PREFIX = "leornian-gutendex:";
   const WIKI_CACHE_PREFIX = "leornian-wiki:";
   const memoryCache = new Map();
+  let wikiWarmedUp = false;
+
+  function warmWikiProxy() {
+    if (wikiWarmedUp || location.protocol === "file:") return;
+    wikiWarmedUp = true;
+    fetch("/api/wiki?ping=1").catch(() => {});
+  }
 
   // 已核验的 Project Gutenberg 公版原著目录（作即时渲染与 Gutendex 网络波动兜底）
   const GUTENDEX_CATALOG = {
@@ -875,7 +882,34 @@
     return { books: results, source: "live" };
   }
 
-  // ---- Wikipedia API Client（优先走同域 /api/wiki 中转，静默降级直连） ----
+  // ---- Wikipedia API Client（优先走同域 /api/wiki 中转，失败自动重试一次） ----
+  async function requestWikiProxyOnce(cleanTitle, safeLang) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 16000);
+    try {
+      const proxyRes = await fetch(
+        `/api/wiki?title=${encodeURIComponent(cleanTitle)}&lang=${safeLang}`,
+        { signal: controller.signal },
+      );
+      const contentType = proxyRes.headers.get("content-type") || "";
+      if (!contentType.includes("application/json")) {
+        return { kind: "no-proxy" };
+      }
+      const payload = await proxyRes.json();
+      if (proxyRes.ok && payload?.title) {
+        return { kind: "ok", record: { ...payload, via: "proxy" } };
+      }
+      if (proxyRes.status === 404) {
+        return { kind: "not-found" };
+      }
+      return { kind: "transient-error" };
+    } catch {
+      return { kind: "transient-error" };
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
   async function fetchWikiSummary(title, lang = "zh") {
     const cleanTitle = String(title || "").trim();
     if (!cleanTitle) throw new Error("请输入词条名称");
@@ -884,35 +918,24 @@
     const cached = readStorageCache(cacheKey);
     if (cached) return { ...cached, via: cached.via || "cache" };
 
-    // 1. 优先请求同域 /api/wiki（Vercel Function 海外服务器中转，国内免代理直连）
+    // 1. 优先请求同域 /api/wiki（Vercel 新加坡节点中转，国内免代理直连）
     if (location.protocol !== "file:") {
-      try {
-        const controller = new AbortController();
-        const timer = setTimeout(() => controller.abort(), 9000);
-        try {
-          const proxyRes = await fetch(
-            `/api/wiki?title=${encodeURIComponent(cleanTitle)}&lang=${safeLang}`,
-            { signal: controller.signal },
-          );
-          const contentType = proxyRes.headers.get("content-type") || "";
-          if (contentType.includes("application/json")) {
-            const payload = await proxyRes.json();
-            if (proxyRes.ok && payload?.title) {
-              const record = { ...payload, via: "proxy" };
-              writeStorageCache(cacheKey, record);
-              return record;
-            }
-            if (proxyRes.status === 404) {
-              throw new Error("未找到该维基词条");
-            }
-          }
-        } finally {
-          clearTimeout(timer);
-        }
-      } catch (err) {
-        if (err?.message === "未找到该维基词条") throw err;
-        // 若 /api/wiki 不存在（如 python http.server / GitHub Pages），回退到浏览器直连
+      let result = await requestWikiProxyOnce(cleanTitle, safeLang);
+      if (result.kind === "transient-error") {
+        // 首次冷启动或瞬时波动时自动静默重试一次
+        result = await requestWikiProxyOnce(cleanTitle, safeLang);
       }
+      if (result.kind === "ok") {
+        writeStorageCache(cacheKey, result.record);
+        return result.record;
+      }
+      if (result.kind === "not-found") {
+        throw new Error("未找到该维基词条，请换个写法试试");
+      }
+      if (result.kind === "transient-error") {
+        throw new Error("百科中转服务刚刚超时，请再点一次重试");
+      }
+      // 仅当 /api/wiki 返回非 JSON（即纯静态本地预览或 GitHub Pages）时继续尝试直连
     }
 
     // 2. 降级尝试浏览器直连 Wikipedia REST API（适用于海外或已配置代理环境）
@@ -937,12 +960,12 @@
       }
     } catch (err) {
       if (String(err?.message).includes("HTTP 404")) {
-        throw new Error("未找到该维基词条");
+        throw new Error("未找到该维基词条，请换个写法试试");
       }
     }
 
     throw new Error(
-      "当前环境无法访问 /api/wiki 或直连 Wikipedia（本地静态预览不含 Serverless 函数；部署至 Vercel 后将由海外节点自动中转）。",
+      "当前静态环境无法直连 Wikipedia（部署在 Vercel 的站点将由 /api/wiki 自动中转）。",
     );
   }
 
@@ -1620,6 +1643,7 @@
     const root = document.querySelector("main");
     if (!root) return;
     bindReadingDrawers(root);
+    warmWikiProxy();
 
     const poetryMount = root.querySelector("[data-poetry-explorer-mount]");
     if (poetryMount) initPoetryExplorer(poetryMount);
