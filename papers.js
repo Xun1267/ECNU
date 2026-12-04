@@ -1222,6 +1222,51 @@
     }</p>`;
   }
 
+  async function applyPaperTarget() {
+    const target = window.__leornianTarget;
+    if (!target || target.type !== "paper") return false;
+    const papersMount = document.querySelector("[data-papers-mount]");
+    if (!papersMount) return false;
+    window.__leornianTarget = null;
+    try {
+      const bundle = await loadBundle();
+      state.year = String(target.year);
+      state.type = "all";
+      state.query = "";
+      state.course = "all";
+      state.topic = "all";
+      const input = papersMount.querySelector("[data-paper-search]");
+      if (input) input.value = "";
+      const courseSel = papersMount.querySelector("[data-filter-course]");
+      if (courseSel) courseSel.value = "all";
+      const topicSel = papersMount.querySelector("[data-filter-topic]");
+      if (topicSel) topicSel.value = "all";
+      refreshPapersStage(papersMount, bundle);
+      const qEl = papersMount.querySelector(
+        `.q-item[data-qid="${CSS.escape(target.qid)}"]`,
+      );
+      if (qEl) {
+        setQuestionOpen(qEl, true);
+        updateBatchButton(papersMount);
+        qEl.classList.remove("is-target");
+        void qEl.offsetWidth;
+        qEl.classList.add("is-target");
+        qEl.scrollIntoView({
+          behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+            ? "instant"
+            : "smooth",
+          block: "center",
+        });
+      }
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  window.loadLeornianPapersBundle = loadBundle;
+  window.applyLeornianPaperTarget = applyPaperTarget;
+
   window.initLeornianPapers = async function initLeornianPapers(routeInfo) {
     const papersMount = document.querySelector("[data-papers-mount]");
     const statsMount = document.querySelector("[data-stats-mount]");
@@ -1235,6 +1280,9 @@
         papersMount.innerHTML = renderPapersShell(bundle);
         bindPaperInteractions(papersMount, bundle);
         updateBatchButton(papersMount);
+        if (window.__leornianTarget?.type === "paper") {
+          await applyPaperTarget();
+        }
       }
       if (statsMount && document.body.contains(statsMount)) {
         statsMount.innerHTML = renderStatsSection(bundle);

@@ -22,7 +22,9 @@
     <script defer src="data.js"></script>
     <script defer src="literature.js"></script>
     <script defer src="reference.js"></script>
+    <script defer src="readings.js"></script>
     <script defer src="papers.js"></script>
+    <script defer src="search.js"></script>
     <script defer src="app.js"></script>
   </head>
   <body>
@@ -51,12 +53,24 @@
           <a href="#school" data-page="school">院校考情</a>
           <span class="nav-indicator" aria-hidden="true"></span>
         </nav>
-        <button
-          type="button"
-          class="theme-switch"
-          aria-label="夜读模式"
-          aria-pressed="false"
-        ></button>
+        <div class="header-actions">
+          <button
+            type="button"
+            class="search-switch"
+            data-search-open
+            aria-label="全站搜索"
+          >
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span>搜索</span>
+            <kbd aria-hidden="true">/</kbd>
+          </button>
+          <button
+            type="button"
+            class="theme-switch"
+            aria-label="夜读模式"
+            aria-pressed="false"
+          ></button>
+        </div>
       </div>
     </header>
     <main class="shell" id="main" tabindex="-1"></main>

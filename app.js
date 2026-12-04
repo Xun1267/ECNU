@@ -191,13 +191,14 @@ function papersPage() {
 function resourceItem({ title, url, why }) {
   return `<div class="resource-item"><h3>${sourceLink(url, title)}</h3><p>${why}</p></div>`;
 }
-function chapterLibrary(chapters, extra = []) {
+function chapterLibrary(chapters, extra = [], courseId = "") {
   return `<div class="chapter-list">${chapters
     .map(
       (ch, i) => `
     <details class="chapter" name="chapters" data-chapter="${i}">
       <summary><span>${number(i)}</span><b>${ch.title}</b><span class="chapter-plus" aria-hidden="true"></span></summary>
       <div class="chapter-body"><dl><div><dt>知识点</dt><dd>${ch.points}</dd></div><div><dt>阅读材料</dt><dd>${ch.reading}</dd></div><div><dt>研读方法</dt><dd>${ch.guide}</dd></div></dl>
+      ${courseId ? window.renderReadingSectionHtml?.(courseId, i) || "" : ""}
       ${extra[i] ? resourceItem({ title: extra[i][0], url: extra[i][1], why: extra[i][2] }) : ""}</div>
     </details>`,
     )
@@ -264,6 +265,22 @@ function literatureCourse(course) {
   const previous = LITERATURE[i - 1];
   const next = LITERATURE[i + 1];
   const mapTitle = i === 4 ? "知识框架" : "发展脉络";
+  const isWorld = course.id === "world";
+  const tocItems = [
+    ["intro", "学科介绍"],
+    ["book", "参考教材"],
+    ["map", mapTitle],
+    ["chapters", "章节目录与作品"],
+    ...(isWorld
+      ? [
+          ["poetry-library", "英文原诗馆"],
+          ["gutenberg-library", "公版原著库"],
+        ]
+      : []),
+    ["past-questions", "相关真题"],
+    ["method", "学习方法"],
+    ["resources", "网络课程"],
+  ];
   return `
     <div class="breadcrumbs"><a href="#subjects">考试科目</a><span> / </span><a href="#subjects/847">847 文学基础</a></div>
     ${heading(course.title, `文学课程 ${number(i)} / ${LITERATURE.length}`, COURSE_SCOPE[i])}
@@ -271,42 +288,57 @@ function literatureCourse(course) {
       ${artwork(course.id)}
       ${standaloneSection("intro", "学科介绍", `<p>${course.intro}</p><h3>学习重点</h3><p>${course.focus}</p>`)}
       ${standaloneSection("book", "参考教材", bookEntry(course, i))}
-      ${standaloneSection("map", mapTitle, eraMap(i))}
-      ${standaloneSection("chapters", "章节目录与作品", chapterLibrary(course.chapters))}
+      ${standaloneSection("map", mapTitle, `${eraMap(i)}<div class="wiki-box-mount" data-wiki-explorer-mount="${course.id}"></div>`)}
+      ${standaloneSection("chapters", "章节目录与作品", chapterLibrary(course.chapters, [], course.id))}
+      ${
+        isWorld
+          ? standaloneSection(
+              "poetry-library",
+              "英文原诗馆 · PoetryDB",
+              `<div data-poetry-explorer-mount></div>`,
+            ) +
+            standaloneSection(
+              "gutenberg-library",
+              "公版原著书库 · Gutendex",
+              `<div data-gutendex-explorer-mount></div>`,
+            )
+          : ""
+      }
       ${standaloneSection("past-questions", "相关真题", `<div class="course-papers" data-course-papers="${course.id}"></div>`)}
       ${standaloneSection("method", "学习方法", `<p>${course.method}</p><h3>阶段安排</h3><p>${course.schedule}</p>`)}
       ${standaloneSection("resources", "网络课程", resourceItem(course.resource))}
       <div class="pagination">${previous ? linked(courseHref(previous), `上一门 · ${previous.title}`) : linked("#subjects/847", "返回课程目录")}${next ? linked(courseHref(next), `下一门 · ${next.title}`) : linked("#plan", "备考指南")}</div>
-    </article>${readingIndex(
-      [
-        ["intro", "学科介绍"],
-        ["book", "参考教材"],
-        ["map", mapTitle],
-        ["chapters", "章节目录与作品"],
-        ["past-questions", "相关真题"],
-        ["method", "学习方法"],
-        ["resources", "网络课程"],
-      ],
-      course,
-    )}</div>`;
+    </article>${readingIndex(tocItems, course)}</div>`;
 }
 function subjectDetail(item) {
   const [code, title, points] = item;
   const guide = SUBJECT_GUIDES[code];
+  const isEnglish = code === "204";
+  const tocItems = [
+    ["intro", "考试范围"],
+    ["chapters", "知识体系"],
+    ...(isEnglish ? [["poetry-library", "英文诗歌精读"]] : []),
+    ["book", "参考教材"],
+    ["method", "复习方法"],
+    ["resources", "网络课程"],
+  ];
   return `${heading(`${code} ${title}`, `初试 · ${points} 分`)}${subjectTabs(code)}
     <div class="reading-layout"><article class="prose">
       ${standaloneSection("intro", "考试范围", `<p>${guide.intro}</p>`)}
       ${standaloneSection("chapters", "知识体系", chapterLibrary(guide.chapters, CHAPTER_RESOURCES[code]))}
+      ${
+        isEnglish
+          ? standaloneSection(
+              "poetry-library",
+              "英文诗歌精读 · PoetryDB",
+              `<div data-poetry-explorer-mount></div>`,
+            )
+          : ""
+      }
       ${standaloneSection("book", "参考教材", `<p>${guide.book}</p>`)}
       ${standaloneSection("method", "复习方法", `<p>${guide.method}</p>`)}
       ${standaloneSection("resources", "网络课程", resourceItem(guide.resource))}
-    </article>${readingIndex([
-      ["intro", "考试范围"],
-      ["chapters", "知识体系"],
-      ["book", "参考教材"],
-      ["method", "复习方法"],
-      ["resources", "网络课程"],
-    ])}</div>`;
+    </article>${readingIndex(tocItems)}</div>`;
 }
 function plan() {
   return `${heading("备考指南", "2026 年 12 月 — 2027 年 12 月", "从通读教材、建立知识框架，到专题比较与限时训练。")}
@@ -445,6 +477,7 @@ async function renderRoute() {
         behavior: reduceMotion.matches ? "instant" : "smooth",
       });
     }
+    applyLeornianTarget();
     return;
   }
 
@@ -484,9 +517,11 @@ async function renderRoute() {
     );
     if (el) el.open = true;
   }
+  const hasTarget = Boolean(window.__leornianTarget);
+  window.initLeornianReadings?.(next);
   window.initLeornianPapers?.(next);
   if (navigated) {
-    if (!next.anchor) {
+    if (!next.anchor && !hasTarget) {
       window.scrollTo({
         top: routeScroll.get(next.key) || 0,
         behavior: "instant",
@@ -503,7 +538,40 @@ async function renderRoute() {
       );
     }
   }
+  applyLeornianTarget();
 }
+
+function applyLeornianTarget() {
+  const target = window.__leornianTarget;
+  if (!target) return;
+  if (target.type === "paper") {
+    window.applyLeornianPaperTarget?.();
+    return;
+  }
+  if (
+    target.type === "chapter" ||
+    target.type === "reading" ||
+    target.type === "subject-chapter"
+  ) {
+    const ch = main.querySelector(
+      `.chapter[data-chapter="${target.chapterIndex}"]`,
+    );
+    if (!ch) return;
+    window.__leornianTarget = null;
+    ch.open = true;
+    if (target.type === "reading" && target.readingId) {
+      const drawer = ch.querySelector("[data-reading-drawer]");
+      if (drawer) window.openReadingInDrawer?.(drawer, target.readingId);
+    }
+    requestAnimationFrame(() => {
+      ch.scrollIntoView({
+        behavior: reduceMotion.matches ? "instant" : "smooth",
+        block: "start",
+      });
+    });
+  }
+}
+window.applyLeornianTarget = applyLeornianTarget;
 
 function theme() {
   return (
